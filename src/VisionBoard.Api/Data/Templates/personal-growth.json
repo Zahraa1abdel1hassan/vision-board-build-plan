@@ -1,0 +1,350 @@
+{
+  "key": "personal-growth",
+  "category": "learning",
+  "imageKey": "journal",
+  "sortOrder": 5,
+  "featured": false,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "تطوير الذات",
+        "summary": "بناء الثقة والعادات الجيدة والقراءة ومهارات التواصل.",
+        "boardTitle": "نسختي الأفضل ٢٠٢٧",
+        "subtitle": "أنمو كل يوم قليلًا",
+        "quote": "قليل دائم خير من كثير منقطع",
+        "quoteSource": "قول مأثور"
+      },
+      "en": {
+        "name": "Personal Growth",
+        "summary": "Confidence, good habits, reading and better communication.",
+        "boardTitle": "My Best Self 2027",
+        "subtitle": "Growing a little every day",
+        "quote": "A little that lasts is better than a lot that stops.",
+        "quoteSource": "Arabic saying"
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "عادات يومية ثابتة",
+          "en": "Steady daily habits"
+        },
+        "description": {
+          "ar": "ثلاث عادات صغيرة تسند يومي.",
+          "en": "Three small habits that hold up my day."
+        },
+        "targetMonth": 6,
+        "imageKey": "journal",
+        "stages": [
+          {
+            "title": {
+              "ar": "عادة واحدة",
+              "en": "One habit"
+            },
+            "startMonth": 1,
+            "endMonth": 2,
+            "expectedOutcome": {
+              "ar": "عادة صباحية ثابتة.",
+              "en": "One steady morning habit."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "اختيار العادة وربطها بموعد",
+                  "en": "Choose the habit and tie it to a time"
+                },
+                "durationMinutes": 20,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تنفيذ العادة الصباحية",
+                  "en": "Do the morning habit"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "ثلاث عادات",
+              "en": "Three habits"
+            },
+            "startMonth": 3,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "ثلاث عادات مستمرة شهرين كاملين.",
+              "en": "Three habits kept for two full months."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تنفيذ العادات الثلاث",
+                  "en": "Do all three habits"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              },
+              {
+                "title": {
+                  "ar": "مراجعة الأسبوع",
+                  "en": "Weekly review"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "التحدث بثقة",
+          "en": "Speak with confidence"
+        },
+        "description": {
+          "ar": "التعبير عن رأيي أمام الآخرين براحة.",
+          "en": "Share my opinion in front of others with ease."
+        },
+        "targetMonth": 10,
+        "imageKey": "desk",
+        "stages": [
+          {
+            "title": {
+              "ar": "التدريب",
+              "en": "Practice"
+            },
+            "startMonth": 2,
+            "endMonth": 5,
+            "expectedOutcome": {
+              "ar": "تسجيلات تُظهر تحسنًا واضحًا.",
+              "en": "Recordings that show clear progress."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تسجيل حديث لدقيقتين",
+                  "en": "Record a two-minute talk"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "تعلّم أسلوب إلقاء جديد",
+                  "en": "Learn a new speaking technique"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "المواجهة",
+              "en": "Step up"
+            },
+            "startMonth": 6,
+            "endMonth": 10,
+            "expectedOutcome": {
+              "ar": "ثلاث مشاركات أمام جمهور.",
+              "en": "Three talks in front of an audience."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "المشاركة برأي في اجتماع",
+                  "en": "Speak up in a meeting"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "إلقاء كلمة قصيرة أمام مجموعة",
+                  "en": "Give a short talk to a group"
+                },
+                "durationMinutes": 45,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "قراءة ١٢ كتابًا في النمو",
+          "en": "Read 12 growth books"
+        },
+        "description": {
+          "ar": "كتاب كل شهر وفكرة واحدة أطبقها منه.",
+          "en": "A book a month and one idea applied from each."
+        },
+        "targetMonth": 12,
+        "imageKey": "books",
+        "stages": [
+          {
+            "title": {
+              "ar": "النصف الأول",
+              "en": "First half"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "ستة كتب وست أفكار مطبقة.",
+              "en": "Six books and six applied ideas."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إنهاء كتاب الشهر",
+                  "en": "Finish the book of the month"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 1
+              },
+              {
+                "title": {
+                  "ar": "قراءة ١٠ صفحات",
+                  "en": "Read 10 pages"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              }
+            ],
+            "cumulativeTarget": 6
+          },
+          {
+            "title": {
+              "ar": "النصف الثاني",
+              "en": "Second half"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "اثنا عشر كتابًا.",
+              "en": "Twelve books."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إنهاء كتاب الشهر",
+                  "en": "Finish the book of the month"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 1
+              },
+              {
+                "title": {
+                  "ar": "تطبيق فكرة من الكتاب",
+                  "en": "Apply an idea from the book"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 12
+          }
+        ],
+        "numericTarget": 12,
+        "unit": {
+          "ar": "كتاب",
+          "en": "books"
+        }
+      },
+      {
+        "title": {
+          "ar": "فهم نفسي أكثر",
+          "en": "Know myself better"
+        },
+        "description": {
+          "ar": "وضوح في قيمي وما أريده حقًا.",
+          "en": "Clarity about my values and what I really want."
+        },
+        "targetMonth": 8,
+        "imageKey": "notebook",
+        "stages": [
+          {
+            "title": {
+              "ar": "التأمل",
+              "en": "Reflect"
+            },
+            "startMonth": 1,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "قائمة بخمس قيم أساسية.",
+              "en": "A list of five core values."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "كتابة إجابة عن سؤال عميق",
+                  "en": "Answer one deep question in writing"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "سؤال شخص مقرّب عن نقاط قوتي",
+                  "en": "Ask someone close about my strengths"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الاختيار",
+              "en": "Choose"
+            },
+            "startMonth": 5,
+            "endMonth": 8,
+            "expectedOutcome": {
+              "ar": "قراران مهمان مبنيان على قيمي.",
+              "en": "Two important decisions based on my values."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "مراجعة وقتي مقابل قيمي",
+                  "en": "Compare my time with my values"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "قول لا لما لا يناسبني",
+                  "en": "Say no to something that does not fit"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

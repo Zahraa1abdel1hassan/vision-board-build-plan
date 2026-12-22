@@ -1,0 +1,417 @@
+{
+  "key": "dream-lifestyle",
+  "category": "lifestyle-travel",
+  "imageKey": "home",
+  "sortOrder": 6,
+  "featured": false,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "نمط الحياة الذي أحلم به",
+        "summary": "بيت دافئ وروتين جميل ووقت للأحبة والهوايات.",
+        "boardTitle": "حياتي كما أحبها ٢٠٢٧",
+        "subtitle": "تفاصيل صغيرة تصنع حياة جميلة",
+        "quote": "الحياة الجميلة تُبنى من تفاصيل يومية نختارها بحب."
+      },
+      "en": {
+        "name": "Dream Lifestyle",
+        "summary": "A warm home, beautiful routines and time for loved ones and hobbies.",
+        "boardTitle": "The Life I Love, 2027",
+        "subtitle": "Small details make a beautiful life",
+        "quote": "A beautiful life is built from daily details chosen with love."
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "بيت يشبهني",
+          "en": "A home that feels like me"
+        },
+        "description": {
+          "ar": "مساحات مرتبة ودافئة تعبّر عني.",
+          "en": "Tidy, warm spaces that express who I am."
+        },
+        "targetMonth": 8,
+        "imageKey": "home",
+        "stages": [
+          {
+            "title": {
+              "ar": "الرؤية",
+              "en": "The vision"
+            },
+            "startMonth": 1,
+            "endMonth": 3,
+            "expectedOutcome": {
+              "ar": "لوحة ألوان وخطة لكل غرفة.",
+              "en": "A color palette and a plan for each room."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "جمع صور ملهمة",
+                  "en": "Collect inspiring pictures"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "قياس الغرف ووضع ميزانية",
+                  "en": "Measure rooms and set a budget"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التنفيذ",
+              "en": "Make it real"
+            },
+            "startMonth": 4,
+            "endMonth": 8,
+            "expectedOutcome": {
+              "ar": "غرفتان مكتملتان.",
+              "en": "Two finished rooms."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "العمل على ركن واحد",
+                  "en": "Work on one corner"
+                },
+                "durationMinutes": 90,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "إضافة نبتة أو لمسة يدوية",
+                  "en": "Add a plant or handmade touch"
+                },
+                "durationMinutes": 40,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "صباحات هادئة",
+          "en": "Slow mornings"
+        },
+        "description": {
+          "ar": "ساعة صباحية لي قبل زحمة اليوم.",
+          "en": "A morning hour for myself before the rush."
+        },
+        "targetMonth": 5,
+        "imageKey": "gratitude",
+        "stages": [
+          {
+            "title": {
+              "ar": "تصميم الروتين",
+              "en": "Design the routine"
+            },
+            "startMonth": 1,
+            "endMonth": 2,
+            "expectedOutcome": {
+              "ar": "روتين من ثلاث خطوات أحبها.",
+              "en": "A routine of three steps I love."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "كتابة روتين الصباح المثالي",
+                  "en": "Write my ideal morning routine"
+                },
+                "durationMinutes": 20,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "الاستيقاظ أبكر بنصف ساعة",
+                  "en": "Wake up half an hour earlier"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الاستمتاع به",
+              "en": "Enjoy it"
+            },
+            "startMonth": 3,
+            "endMonth": 5,
+            "expectedOutcome": {
+              "ar": "خمسة صباحات هادئة أسبوعيًا.",
+              "en": "Five slow mornings a week."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "قهوة بلا هاتف",
+                  "en": "Coffee without my phone"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              },
+              {
+                "title": {
+                  "ar": "تحضير الصباح من الليل",
+                  "en": "Prepare the morning the night before"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "وقت للأحبة",
+          "en": "Time for loved ones"
+        },
+        "description": {
+          "ar": "لقاءات منتظمة لا تنتظر المناسبات.",
+          "en": "Regular time together, without waiting for occasions."
+        },
+        "targetMonth": 12,
+        "imageKey": "planner",
+        "stages": [
+          {
+            "title": {
+              "ar": "الموعد الثابت",
+              "en": "A fixed date"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "لقاء عائلي أسبوعي.",
+              "en": "A weekly family gathering."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "عشاء عائلي بلا شاشات",
+                  "en": "Screen-free family dinner"
+                },
+                "durationMinutes": 90,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "الاتصال بقريب بعيد",
+                  "en": "Call a relative who lives far away"
+                },
+                "durationMinutes": 20,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "ذكريات أكبر",
+              "en": "Bigger memories"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "ثلاث مناسبات من تنظيمي.",
+              "en": "Three gatherings I hosted."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تنظيم لقاء للأصدقاء",
+                  "en": "Host friends"
+                },
+                "durationMinutes": 180,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "طباعة صور الشهر",
+                  "en": "Print this month's photos"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "هواية تملؤني فرحًا",
+          "en": "A hobby that brings me joy"
+        },
+        "description": {
+          "ar": "وقت أسبوعي لهواية بلا هدف سوى المتعة.",
+          "en": "Weekly time for a hobby with no goal but joy."
+        },
+        "targetMonth": 10,
+        "imageKey": "studio",
+        "stages": [
+          {
+            "title": {
+              "ar": "التجربة",
+              "en": "Explore"
+            },
+            "startMonth": 2,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "تجربة ثلاث هوايات واختيار واحدة.",
+              "en": "Three hobbies tried and one chosen."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تجربة هواية جديدة",
+                  "en": "Try a new hobby"
+                },
+                "durationMinutes": 90,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "شراء الأدوات الأساسية",
+                  "en": "Get the basic tools"
+                },
+                "durationMinutes": 45,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الممارسة",
+              "en": "Practice"
+            },
+            "startMonth": 5,
+            "endMonth": 10,
+            "expectedOutcome": {
+              "ar": "أعمال أفخر بمشاركتها.",
+              "en": "Pieces I am proud to share."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "جلسة هواية",
+                  "en": "Hobby session"
+                },
+                "durationMinutes": 60,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "مشاركة عمل مع الأصدقاء",
+                  "en": "Share a piece with friends"
+                },
+                "durationMinutes": 15,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "خزانة أبسط",
+          "en": "A simpler wardrobe"
+        },
+        "description": {
+          "ar": "قطع أقل أحبها كلها.",
+          "en": "Fewer pieces, all of them loved."
+        },
+        "targetMonth": 4,
+        "imageKey": "journal",
+        "stages": [
+          {
+            "title": {
+              "ar": "الفرز",
+              "en": "Sort"
+            },
+            "startMonth": 1,
+            "endMonth": 2,
+            "expectedOutcome": {
+              "ar": "خزانة خالية مما لا ألبسه.",
+              "en": "A wardrobe free of what I never wear."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "فرز قسم من الخزانة",
+                  "en": "Sort one section of the wardrobe"
+                },
+                "durationMinutes": 40,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "التبرع بالملابس الجيدة",
+                  "en": "Donate clothes in good condition"
+                },
+                "durationMinutes": 45,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الاختيار الواعي",
+              "en": "Choose with care"
+            },
+            "startMonth": 3,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "قائمة قصيرة بما ينقصني فعلًا.",
+              "en": "A short list of what I truly need."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تنسيق إطلالات من الموجود",
+                  "en": "Put together outfits from what I own"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "كتابة قائمة الاحتياجات",
+                  "en": "Write a needs list"
+                },
+                "durationMinutes": 20,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

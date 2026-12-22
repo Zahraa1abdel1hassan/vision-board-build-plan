@@ -1,0 +1,263 @@
+{
+  "key": "gratitude-balance",
+  "category": "wellness",
+  "imageKey": "gratitude",
+  "sortOrder": 9,
+  "featured": false,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "الامتنان والتوازن",
+        "summary": "تأمل يومي ودفتر امتنان وحدود صحية بين جوانب الحياة.",
+        "boardTitle": "عام الامتنان ٢٠٢٧",
+        "subtitle": "أرى النعم وأعيش بهدوء",
+        "quote": "القناعة كنز لا يفنى",
+        "quoteSource": "مثل عربي"
+      },
+      "en": {
+        "name": "Gratitude & Balance",
+        "summary": "Daily reflection, a gratitude journal and healthy limits between parts of life.",
+        "boardTitle": "My 2027 Year of Gratitude",
+        "subtitle": "Seeing blessings, living calmly",
+        "quote": "Contentment is a treasure that never runs out.",
+        "quoteSource": "Arabic proverb"
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "دفتر الامتنان",
+          "en": "Gratitude journal"
+        },
+        "description": {
+          "ar": "ثلاث نعم أكتبها معظم أيام الأسبوع.",
+          "en": "Three blessings written down on most days."
+        },
+        "targetMonth": 12,
+        "imageKey": "gratitude",
+        "stages": [
+          {
+            "title": {
+              "ar": "البداية",
+              "en": "Begin"
+            },
+            "startMonth": 1,
+            "endMonth": 3,
+            "expectedOutcome": {
+              "ar": "ثلاثون صفحة امتنان.",
+              "en": "Thirty gratitude entries."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "كتابة ثلاث نعم",
+                  "en": "Write three blessings"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 4
+              },
+              {
+                "title": {
+                  "ar": "اختيار دفتر ومكان ثابت له",
+                  "en": "Choose a notebook and a place for it"
+                },
+                "durationMinutes": 20,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "المشاركة",
+              "en": "Share it"
+            },
+            "startMonth": 4,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "امتنان أعبّر عنه للآخرين أيضًا.",
+              "en": "Gratitude I also express to others."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "كتابة ثلاث نعم",
+                  "en": "Write three blessings"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              },
+              {
+                "title": {
+                  "ar": "شكر شخص برسالة صادقة",
+                  "en": "Thank someone with a sincere message"
+                },
+                "durationMinutes": 15,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "توازن بين العمل والحياة",
+          "en": "Work-life balance"
+        },
+        "description": {
+          "ar": "وقت محمي للراحة والعائلة ولنفسي.",
+          "en": "Protected time for rest, family and myself."
+        },
+        "targetMonth": 6,
+        "imageKey": "home",
+        "stages": [
+          {
+            "title": {
+              "ar": "الملاحظة",
+              "en": "Notice"
+            },
+            "startMonth": 1,
+            "endMonth": 2,
+            "expectedOutcome": {
+              "ar": "معرفة ما يستنزف وقتي.",
+              "en": "Know what drains my time."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تسجيل كيف قضيت يومي",
+                  "en": "Note how I spent my day"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              },
+              {
+                "title": {
+                  "ar": "تحديد أكبر مصدرين للضغط",
+                  "en": "Identify my two biggest stressors"
+                },
+                "durationMinutes": 30,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الحدود",
+              "en": "Set limits"
+            },
+            "startMonth": 3,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "أربع أمسيات أسبوعيًا بلا عمل.",
+              "en": "Four work-free evenings a week."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إنهاء العمل في موعده",
+                  "en": "Finish work on time"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 4
+              },
+              {
+                "title": {
+                  "ar": "ساعة لنفسي",
+                  "en": "An hour for myself"
+                },
+                "durationMinutes": 60,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "صفاء ذهني",
+          "en": "A clear mind"
+        },
+        "description": {
+          "ar": "هدوء أعود إليه حين تزدحم الأفكار.",
+          "en": "A calm I can return to when thoughts crowd in."
+        },
+        "targetMonth": 9,
+        "imageKey": "garden",
+        "stages": [
+          {
+            "title": {
+              "ar": "التعلّم",
+              "en": "Learn"
+            },
+            "startMonth": 2,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "أسلوب تأمل يناسبني.",
+              "en": "A way of reflecting that suits me."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "جلسة تأمل قصيرة",
+                  "en": "Short reflection session"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              },
+              {
+                "title": {
+                  "ar": "تجربة أسلوب جديد للهدوء",
+                  "en": "Try a new way to unwind"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التعمّق",
+              "en": "Go deeper"
+            },
+            "startMonth": 5,
+            "endMonth": 9,
+            "expectedOutcome": {
+              "ar": "عادة هدوء ثابتة ويوم عزلة لطيف كل شهر.",
+              "en": "A steady calming habit and one gentle day alone each month."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "جلسة تأمل",
+                  "en": "Reflection session"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 4
+              },
+              {
+                "title": {
+                  "ar": "مشي هادئ في الطبيعة",
+                  "en": "Quiet walk in nature"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

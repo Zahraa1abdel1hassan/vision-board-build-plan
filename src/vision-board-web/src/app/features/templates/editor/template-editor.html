@@ -1,0 +1,104 @@
+<main appPageFocus>
+  @if (template(); as template) {
+    <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+      <app-notebook-shell>
+        <div class="page" startPage>
+          <header>
+            <h1>{{ t().customizeHeading }}</h1>
+            <app-language-toggle />
+          </header>
+          <a class="back" [routerLink]="['/templates', template.id]" [queryParams]="{ lang: template.language }">
+            <app-icon name="back" />{{ t().backToPreview }}
+          </a>
+          <p class="hint">{{ t().customizeIntro }}</p>
+
+          @let c = form.controls;
+          <div class="field">
+            <label for="board-title">{{ t().boardTitle }}</label>
+            <input id="board-title" formControlName="title" dir="auto" [attr.aria-invalid]="c.title.touched && c.title.invalid" aria-describedby="board-title-error" />
+            <app-field-error id="board-title-error" [errors]="c.title.touched ? c.title.errors : null" />
+          </div>
+          <div class="field">
+            <label for="board-subtitle">{{ t().subtitle }}</label>
+            <input id="board-subtitle" formControlName="subtitle" dir="auto" [attr.aria-invalid]="c.subtitle.invalid" aria-describedby="board-subtitle-error" />
+            <app-field-error id="board-subtitle-error" [errors]="c.subtitle.errors" />
+          </div>
+          <div class="field">
+            <label for="board-quote">{{ t().quoteText }}</label>
+            <textarea id="board-quote" formControlName="quote" rows="2" dir="auto" [attr.aria-invalid]="c.quote.invalid" aria-describedby="board-quote-error"></textarea>
+            <app-field-error id="board-quote-error" [errors]="c.quote.errors" />
+          </div>
+          <div class="field">
+            <label for="board-source">{{ t().quoteSource }}</label>
+            <input id="board-source" formControlName="quoteSource" dir="auto" [attr.aria-invalid]="c.quoteSource.invalid" aria-describedby="board-source-error" />
+            <app-field-error id="board-source-error" [errors]="c.quoteSource.errors" />
+          </div>
+
+          <section>
+            <h2>{{ i18n.count('goal', c.goals.length) }}</h2>
+            <div class="chips" role="group" [attr.aria-label]="t().chooseGoal">
+              @for (item of c.goals.controls; track item) {
+                <app-goal-chip
+                  [class.invalid]="invalid() && item.invalid"
+                  [title]="item.controls.title.value || t().newGoal"
+                  [number]="$index + 1"
+                  [selected]="$index === goal()"
+                  (chosen)="goal.set($index)"
+                />
+              }
+              @if (c.goals.length < limits.goals) {
+                <button class="chip" type="button" (click)="addGoal()"><app-icon name="add" />{{ t().addGoal }}</button>
+              }
+            </div>
+          </section>
+        </div>
+
+        @if (c.goals.at(goal()); as current) {
+          <app-goal-editor
+            [goal]="current"
+            [number]="goal() + 1"
+            [removals]="removals"
+            (removed)="removeGoal()"
+            (uploaded)="addUpload($event)"
+          />
+        } @else {
+          <p>{{ t().noGoals }}</p>
+        }
+
+        <div class="actions">
+          <div role="status">
+            @if (removals.last(); as title) {
+              <span>{{ i18n.text('removed', { title }) }}</span>
+              <button class="secondary" type="button" (click)="removals.undo()">{{ t().undo }}</button>
+            }
+          </div>
+          @if (invalid() && form.invalid) {
+            <p class="error" role="alert">{{ t().errorsHeading }}</p>
+          }
+          <app-apply-template #apply />
+          <button class="primary" type="submit" [disabled]="apply.busy() || photos.isUploading()">
+            {{ photos.isUploading() ? t().uploading : t().createNotebook }}
+          </button>
+        </div>
+      </app-notebook-shell>
+    </form>
+  } @else {
+    <div class="paper">
+      @if (failed()) {
+        <p role="alert">{{ t().loadFailed }}</p>
+        <button class="primary" type="button" (click)="load()">{{ t().retry }}</button>
+      } @else {
+        <p role="status">{{ t().loading }}</p>
+      }
+      <a class="back" routerLink="/templates"><app-icon name="back" />{{ t().backToTemplates }}</a>
+    </div>
+  }
+</main>
+
+<app-confirmation-dialog
+  #leave
+  [heading]="t().leaveTitle"
+  [message]="t().leaveMessage"
+  [confirmLabel]="t().leaveConfirm"
+  [cancelLabel]="t().stay"
+/>

@@ -1,0 +1,31 @@
+<main class="notebook">
+  <div class="page cover">
+    <header>
+      <div>
+        <h1>{{ t().appName }}</h1>
+        <p class="script" lang="en" dir="ltr">{{ t().script }}</p>
+      </div>
+      <app-language-toggle />
+    </header>
+
+    <div class="photos">
+      <img src="images/notebook.webp" alt="" width="1000" height="747" />
+      <img src="images/books.webp" alt="" width="1000" height="1000" />
+    </div>
+
+    <blockquote>
+      <p>{{ t().quote }}</p>
+      <footer>{{ t().syncNote }}</footer>
+    </blockquote>
+  </div>
+
+  <app-spiral-binding />
+
+  <div class="page form-page">
+    <nav [attr.aria-label]="t().accountPages">
+      <a routerLink="/login" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t().login }}</a>
+      <a routerLink="/register" routerLinkActive="active" ariaCurrentWhenActive="page">{{ t().register }}</a>
+    </nav>
+    <router-outlet />
+  </div>
+</main>

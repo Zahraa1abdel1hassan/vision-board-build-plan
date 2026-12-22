@@ -1,0 +1,350 @@
+{
+  "key": "career-financial-growth",
+  "category": "career-finance",
+  "imageKey": "desk",
+  "sortOrder": 3,
+  "featured": false,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "التطور المهني والمالي",
+        "summary": "خطوات عملية نحو دور أفضل وشبكة أقوى ودخل أعلى.",
+        "boardTitle": "مساري المهني ٢٠٢٧",
+        "subtitle": "أبني مستقبلي خطوة خطوة",
+        "quote": "على قدر أهل العزم تأتي العزائم",
+        "quoteSource": "المتنبي"
+      },
+      "en": {
+        "name": "Career & Financial Growth",
+        "summary": "Practical steps toward a better role, a stronger network and a higher income.",
+        "boardTitle": "My 2027 Career Path",
+        "subtitle": "Building my future step by step",
+        "quote": "Great deeds come in proportion to the resolve of those who do them.",
+        "quoteSource": "Al-Mutanabbi"
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "الوصول إلى دور أفضل",
+          "en": "Move into a better role"
+        },
+        "description": {
+          "ar": "ترقية أو وظيفة جديدة تناسب مهاراتي.",
+          "en": "A promotion or a new job that fits my skills."
+        },
+        "targetMonth": 9,
+        "imageKey": "desk",
+        "stages": [
+          {
+            "title": {
+              "ar": "الاستعداد",
+              "en": "Prepare"
+            },
+            "startMonth": 1,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "سيرة ذاتية محدثة وقائمة إنجازات بالأرقام.",
+              "en": "An updated CV and a list of measurable achievements."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تحديث السيرة الذاتية",
+                  "en": "Update my CV"
+                },
+                "durationMinutes": 90,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تسجيل إنجاز الأسبوع",
+                  "en": "Record this week's achievement"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التقدّم",
+              "en": "Go for it"
+            },
+            "startMonth": 5,
+            "endMonth": 9,
+            "expectedOutcome": {
+              "ar": "ثلاث مقابلات أو حوار ترقية رسمي.",
+              "en": "Three interviews or a formal promotion talk."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "التقدّم إلى فرصة مناسبة",
+                  "en": "Apply for a suitable opportunity"
+                },
+                "durationMinutes": 45,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "التدرّب على مقابلة",
+                  "en": "Practice an interview"
+                },
+                "durationMinutes": 40,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة مهنية معتمدة",
+          "en": "Earn a professional certificate"
+        },
+        "description": {
+          "ar": "شهادة يطلبها مجالي فعلًا.",
+          "en": "A certificate my field really asks for."
+        },
+        "targetMonth": 8,
+        "imageKey": "books",
+        "stages": [
+          {
+            "title": {
+              "ar": "الدراسة",
+              "en": "Study"
+            },
+            "startMonth": 2,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "تغطية المنهج كاملًا.",
+              "en": "The full syllabus covered."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "اختيار الشهادة والتسجيل",
+                  "en": "Choose the certificate and enroll"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "جلسة دراسة",
+                  "en": "Study session"
+                },
+                "durationMinutes": 60,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الاختبار",
+              "en": "Exam"
+            },
+            "startMonth": 7,
+            "endMonth": 8,
+            "expectedOutcome": {
+              "ar": "اجتياز الاختبار من أول محاولة.",
+              "en": "Pass on the first attempt."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "اختبار تجريبي",
+                  "en": "Practice exam"
+                },
+                "durationMinutes": 90,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تقديم الاختبار الرسمي",
+                  "en": "Take the official exam"
+                },
+                "durationMinutes": 180,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "شبكة علاقات مهنية",
+          "en": "Build my professional network"
+        },
+        "description": {
+          "ar": "علاقات صادقة مع أهل المجال.",
+          "en": "Genuine relationships with people in my field."
+        },
+        "targetMonth": 12,
+        "imageKey": "planner",
+        "stages": [
+          {
+            "title": {
+              "ar": "الظهور",
+              "en": "Be visible"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "ملف مهني واضح وحضور منتظم.",
+              "en": "A clear professional profile and a regular presence."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تحسين ملفي على لينكدإن",
+                  "en": "Improve my LinkedIn profile"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "مشاركة فكرة مهنية مفيدة",
+                  "en": "Share a useful professional idea"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التواصل",
+              "en": "Connect"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "عشر محادثات مهنية جديدة.",
+              "en": "Ten new professional conversations."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "دعوة شخص إلى قهوة مهنية",
+                  "en": "Invite someone for a career coffee"
+                },
+                "durationMinutes": 45,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "حضور لقاء أو مؤتمر",
+                  "en": "Attend a meetup or conference"
+                },
+                "durationMinutes": 180,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "ادخار ٦٠٠٠ من دخلي",
+          "en": "Save 6,000 from my income"
+        },
+        "description": {
+          "ar": "ادخار شهري ثابت قبل أي إنفاق.",
+          "en": "A fixed monthly saving before any spending."
+        },
+        "targetMonth": 12,
+        "imageKey": "planner",
+        "stages": [
+          {
+            "title": {
+              "ar": "النصف الأول",
+              "en": "First half"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "ادخار ٣٠٠٠.",
+              "en": "3,000 saved."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تحويل ٥٠٠ إلى حساب الادخار",
+                  "en": "Transfer 500 to savings"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 500
+              },
+              {
+                "title": {
+                  "ar": "مراجعة مصروفات الأسبوع",
+                  "en": "Review the week's spending"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 3000
+          },
+          {
+            "title": {
+              "ar": "النصف الثاني",
+              "en": "Second half"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "ادخار ٦٠٠٠.",
+              "en": "6,000 saved."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تحويل ٥٠٠ إلى حساب الادخار",
+                  "en": "Transfer 500 to savings"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 500
+              },
+              {
+                "title": {
+                  "ar": "البحث عن طريقة لزيادة الدخل",
+                  "en": "Explore one way to earn more"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 6000
+          }
+        ],
+        "numericTarget": 6000,
+        "unit": {
+          "ar": "وحدة نقدية",
+          "en": "currency units"
+        }
+      }
+    ]
+  }
+}

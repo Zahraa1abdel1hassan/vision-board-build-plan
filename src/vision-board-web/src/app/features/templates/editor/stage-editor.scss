@@ -1,0 +1,70 @@
+fieldset,
+li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--outline-variant);
+  border-radius: 14px;
+}
+
+fieldset {
+  background: var(--surface-container-lowest);
+}
+
+// Floated so the border does not run through it.
+legend {
+  float: inline-start;
+  grid-column: 1 / -1;
+  padding: 0;
+  font-weight: 600;
+  line-height: 2.75rem;
+}
+
+.remove {
+  position: absolute;
+  inset-block-start: 1rem;
+  inset-inline-end: 1rem;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.field {
+  align-content: start;
+  min-inline-size: 0;
+}
+
+ul {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  padding: 0.75rem;
+  background: var(--surface-container-low);
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+
+  input {
+    min-inline-size: 0;
+  }
+
+  button {
+    flex-shrink: 0;
+  }
+}
+
+.add {
+  justify-self: start;
+}

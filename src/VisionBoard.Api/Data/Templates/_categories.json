@@ -1,0 +1,37 @@
+[
+  {
+    "key": "yearly-vision",
+    "name": {
+      "ar": "رؤية سنوية",
+      "en": "Yearly Vision"
+    }
+  },
+  {
+    "key": "learning",
+    "name": {
+      "ar": "تعليم وتطوير",
+      "en": "Learning"
+    }
+  },
+  {
+    "key": "wellness",
+    "name": {
+      "ar": "صحة وتوازن",
+      "en": "Health & Balance"
+    }
+  },
+  {
+    "key": "career-finance",
+    "name": {
+      "ar": "مهني ومالي",
+      "en": "Career & Finance"
+    }
+  },
+  {
+    "key": "lifestyle-travel",
+    "name": {
+      "ar": "حياة وسفر",
+      "en": "Lifestyle & Travel"
+    }
+  }
+]

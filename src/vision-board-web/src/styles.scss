@@ -1,0 +1,470 @@
+// Design tokens from stitch_interactive_vision_board_app/design_system.md.
+:root {
+  --primary: #465331;
+  --on-primary: #fff;
+  --primary-container: #5e6b47;
+  --primary-tint: #e8f0d8;
+  --on-primary-tint: #293415;
+  --secondary-container: #e0e5cf;
+  --on-secondary-container: #2d3224;
+  --error: #ba1a1a;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --tertiary-container: #f2e2ec;
+  --on-tertiary-container: #42283c;
+  --blush-ground: #f5e9e5;
+  --surface: #fdfbf7;
+  --surface-container-lowest: #fff;
+  --surface-container-low: #f7f2ec;
+  --surface-container: #f2ece4;
+  --surface-container-high: #eae2d9;
+  --surface-container-highest: #e2d9ce;
+  --on-surface: #201a18;
+  --on-surface-variant: #4f4d46;
+  --outline: #7a776e;
+  --outline-variant: #d5cfc5;
+  --spiral-metal: #8e877e;
+  --notebook-shadow: 0 20px 48px rgb(32 26 24 / 9%), 0 4px 12px rgb(32 26 24 / 5%);
+
+  --font-display: 'Aref Ruqaa', serif;
+  --font-body: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+
+  /* Lets a physical offset such as a shadow follow the reading direction. */
+  --inline-direction: 1;
+  /* Lines text up with the page even when its own language runs the other way. */
+  --page-start: left;
+
+  color-scheme: light;
+}
+
+html[dir='rtl'] {
+  --inline-direction: -1;
+  --page-start: right;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--blush-ground);
+  color: var(--on-surface);
+  font: 1rem/1.5 var(--font-body);
+}
+
+app-root {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-block-size: 100dvh;
+}
+
+app-root > :where(:not(.desk, router-outlet)) {
+  display: grid;
+  place-items: center;
+  min-inline-size: 0;
+  padding: 1rem;
+}
+
+router-outlet {
+  display: none; // Otherwise it takes up a gap in flex and grid layouts.
+}
+
+app-login,
+app-register {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.desk {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  color: var(--spiral-metal);
+  pointer-events: none;
+
+  svg {
+    position: absolute;
+    inline-size: 24rem;
+    opacity: 0.15;
+  }
+
+  .top {
+    inset-block-start: 0;
+    inset-inline-end: 0;
+  }
+
+  .bottom {
+    inset-block-end: 0;
+    inset-inline-start: 0;
+    inline-size: 20rem;
+    rotate: 180deg;
+  }
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font: 700 1.875rem/2.5rem var(--font-display);
+  text-wrap: balance;
+}
+
+h2 {
+  font: 700 1.75rem/2.375rem var(--font-display);
+}
+
+.script {
+  color: var(--primary);
+  // Caveat has no Arabic letters, so Arabic subtitles use the calligraphic font.
+  font: 600 1.25rem/1.625rem 'Caveat', 'Aref Ruqaa', cursive;
+  text-align: var(--page-start); // Lines up with the title, whatever language the text is in.
+}
+
+.intro p {
+  color: var(--on-surface-variant);
+  font-size: 0.875rem;
+}
+
+.paper {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  inline-size: 100%;
+  max-inline-size: 32rem;
+  padding: 2rem;
+  border: 1px solid var(--outline-variant);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--notebook-shadow);
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+
+  label {
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  :is(input, select, textarea) {
+    inline-size: 100%;
+    min-block-size: 2.75rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--outline-variant);
+    border-radius: 14px;
+    background: var(--surface-container-low);
+    color: inherit;
+    font: inherit; // At least 16px, or iOS zooms the page when a field gets focus.
+  }
+
+  [aria-invalid='true'] {
+    border-color: var(--error);
+  }
+
+  select {
+    appearance: none;
+    padding-inline-end: 2.25rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='20' height='20' fill='%234f4d46'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-position: right 0.75rem center;
+    background-repeat: no-repeat;
+  }
+
+  textarea {
+    min-block-size: 5rem;
+    resize: vertical;
+  }
+}
+
+// Emails and passwords are left-to-right text, aligned with the page like the design.
+[dir='rtl'] .field select {
+  background-position-x: left 0.75rem;
+}
+
+[dir='rtl'] .field input[dir='ltr'] {
+  text-align: right;
+}
+
+.with-toggle {
+  position: relative;
+
+  .field & input {
+    padding-inline: 1rem;
+  }
+
+  app-password-toggle {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-end: 0.25rem;
+  }
+}
+
+[dir='rtl'] .with-toggle input {
+  padding-left: 3.25rem;
+}
+
+[dir='ltr'] .with-toggle input {
+  padding-right: 3.25rem;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-block-size: 2.75rem;
+  font-size: 0.875rem;
+
+  input {
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    accent-color: var(--primary);
+  }
+}
+
+.hint {
+  color: var(--on-surface-variant);
+  font-size: 0.75rem;
+}
+
+.error {
+  color: var(--error);
+  font-size: 0.875rem;
+
+  &:empty {
+    display: none;
+  }
+}
+
+// Shown above data that could not be updated.
+.stale {
+  color: var(--error);
+  font-size: 0.875rem;
+
+  button {
+    min-block-size: 2.75rem;
+    padding-inline: 0.5rem;
+    background: transparent;
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: underline;
+  }
+}
+
+.notice {
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  background: var(--primary-tint);
+  color: var(--on-primary-tint);
+}
+
+button {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.primary,
+.secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-block-size: 2.75rem;
+  padding-inline: 1.5rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  touch-action: manipulation;
+  transition: background-color 140ms ease-out;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+}
+
+.primary {
+  background: var(--primary);
+  color: var(--on-primary);
+
+  &:is(:hover, :active) {
+    background: var(--primary-container);
+  }
+}
+
+.secondary {
+  border: 1px solid var(--outline-variant);
+  background: var(--surface-container-lowest);
+  color: var(--on-surface);
+
+  &:is(:hover, :active) {
+    background: var(--surface-container);
+  }
+}
+
+.icon-button {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--outline-variant);
+  border-radius: 50%;
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  touch-action: manipulation;
+
+  &:is(:hover, :active) {
+    background: var(--surface-container-high);
+  }
+
+  &.danger {
+    border-color: transparent;
+    background: var(--error-container);
+    color: var(--on-error-container);
+  }
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding: 0.25rem 1rem;
+  border: 1px solid var(--outline-variant);
+  border-radius: 999px;
+  background: var(--surface-container);
+  color: var(--on-surface-variant);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  touch-action: manipulation;
+  transition: background-color 140ms ease-out;
+
+  &:hover {
+    background: var(--surface-container-high);
+  }
+
+  &[aria-pressed='true'] {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--on-primary);
+  }
+}
+
+.badge {
+  padding: 0.0625rem 0.5rem;
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+  background: var(--surface-container-lowest);
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-block-size: 2.75rem;
+  color: var(--primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+// A single sheet of paper, for pages that are not the notebook itself.
+.sheet {
+  display: grid;
+  align-content: start;
+  gap: 1.5rem;
+  inline-size: 100%;
+  max-inline-size: 75rem;
+  padding: 1.25rem 1rem;
+  background: var(--surface);
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+// Focused by script when the page opens, not something the user can act on.
+main:focus-visible {
+  outline: none;
+}
+
+// Keeps focused controls clear of the fixed bottom bar.
+html {
+  scroll-padding-block-end: 6rem;
+}
+
+// Pages of the notebook fill small screens edge to edge.
+app-root > :is(app-notebook, app-template-gallery, app-template-preview, app-template-editor) {
+  padding: 0;
+  place-items: stretch;
+}
+
+@media (min-width: 52rem) {
+  h1 {
+    font-size: 2.5rem;
+    line-height: 3.25rem;
+  }
+
+  .script {
+    font-size: 1.5rem;
+    line-height: 1.875rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media (min-width: 60rem) {
+  html {
+    scroll-padding-block-end: 6rem;
+  }
+
+  app-root > :is(app-notebook, app-template-gallery, app-template-preview, app-template-editor) {
+    place-items: center;
+    padding: 1.5rem;
+  }
+
+  .sheet {
+    padding: 2rem;
+    border: 1px solid var(--outline-variant);
+    border-radius: 20px;
+    box-shadow: var(--notebook-shadow);
+  }
+}
+
+// A mouse needs less room than a finger, as in the design.
+@media (min-width: 60rem) and (pointer: fine) {
+  .chip {
+    min-block-size: 2rem;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

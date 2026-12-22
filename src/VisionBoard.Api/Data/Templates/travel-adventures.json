@@ -1,0 +1,290 @@
+{
+  "key": "travel-adventures",
+  "category": "lifestyle-travel",
+  "imageKey": "travel",
+  "sortOrder": 4,
+  "featured": true,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "السفر والمغامرات",
+        "summary": "رحلات مخططة بميزانية واضحة وتجارب قريبة تملأ العام بالذكريات.",
+        "boardTitle": "رحلاتي في ٢٠٢٧",
+        "subtitle": "أجمع الذكريات لا الأشياء",
+        "quote": "سافر تجد عوضًا عمّن تفارقه",
+        "quoteSource": "الإمام الشافعي"
+      },
+      "en": {
+        "name": "Travel & Adventures",
+        "summary": "Well-planned trips on a clear budget, plus nearby experiences that fill the year with memories.",
+        "boardTitle": "My 2027 Journeys",
+        "subtitle": "Collecting memories, not things",
+        "quote": "Travel, and you will find others in place of those you leave.",
+        "quoteSource": "Imam al-Shafi‘i"
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "رحلة العمر",
+          "en": "The trip of a lifetime"
+        },
+        "description": {
+          "ar": "زيارة وجهة حلمت بها طويلًا.",
+          "en": "Visit a place I have long dreamed of."
+        },
+        "targetMonth": 9,
+        "imageKey": "travel",
+        "stages": [
+          {
+            "title": {
+              "ar": "التخطيط والحجز",
+              "en": "Plan and book"
+            },
+            "startMonth": 1,
+            "endMonth": 5,
+            "expectedOutcome": {
+              "ar": "وجهة ومواعيد وحجوزات مؤكدة.",
+              "en": "Destination, dates and bookings confirmed."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "مقارنة ثلاث وجهات",
+                  "en": "Compare three destinations"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "التحقق من جواز السفر والتأشيرة",
+                  "en": "Check passport and visa"
+                },
+                "durationMinutes": 30,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "البحث عن أسعار الرحلات",
+                  "en": "Look for flight prices"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الاستعداد والسفر",
+              "en": "Prepare and go"
+            },
+            "startMonth": 6,
+            "endMonth": 9,
+            "expectedOutcome": {
+              "ar": "رحلة مريحة وذكريات موثقة.",
+              "en": "A comfortable trip with memories recorded."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إعداد برنامج الرحلة",
+                  "en": "Prepare the itinerary"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تعلّم عبارات من لغة البلد",
+                  "en": "Learn phrases in the local language"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "كتابة يوميات السفر",
+                  "en": "Write a travel journal entry"
+                },
+                "durationMinutes": 20,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "صندوق السفر",
+          "en": "Travel fund"
+        },
+        "description": {
+          "ar": "ادخار ٢٤٠٠ قبل موعد الرحلة.",
+          "en": "Save 2,400 before the trip."
+        },
+        "targetMonth": 8,
+        "imageKey": "planner",
+        "stages": [
+          {
+            "title": {
+              "ar": "البداية",
+              "en": "Start"
+            },
+            "startMonth": 1,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "ادخار ١٢٠٠.",
+              "en": "1,200 saved."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إيداع ٣٠٠ في صندوق السفر",
+                  "en": "Put 300 into the travel fund"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 300
+              },
+              {
+                "title": {
+                  "ar": "إلغاء مصروف غير ضروري",
+                  "en": "Cut one unnecessary expense"
+                },
+                "durationMinutes": 15,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 1200
+          },
+          {
+            "title": {
+              "ar": "الاكتمال",
+              "en": "Complete"
+            },
+            "startMonth": 5,
+            "endMonth": 8,
+            "expectedOutcome": {
+              "ar": "ادخار ٢٤٠٠.",
+              "en": "2,400 saved."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إيداع ٣٠٠ في صندوق السفر",
+                  "en": "Put 300 into the travel fund"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 300
+              },
+              {
+                "title": {
+                  "ar": "تحديث ميزانية الرحلة",
+                  "en": "Update the trip budget"
+                },
+                "durationMinutes": 20,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 2400
+          }
+        ],
+        "numericTarget": 2400,
+        "unit": {
+          "ar": "وحدة نقدية",
+          "en": "currency units"
+        }
+      },
+      {
+        "title": {
+          "ar": "اكتشاف ما حولي",
+          "en": "Explore close to home"
+        },
+        "description": {
+          "ar": "مغامرة قريبة كل شهر.",
+          "en": "One nearby adventure every month."
+        },
+        "targetMonth": 12,
+        "imageKey": "garden",
+        "stages": [
+          {
+            "title": {
+              "ar": "قائمة الأماكن",
+              "en": "The list"
+            },
+            "startMonth": 1,
+            "endMonth": 2,
+            "expectedOutcome": {
+              "ar": "قائمة من ١٢ مكانًا قريبًا.",
+              "en": "A list of 12 nearby places."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "سؤال الأصدقاء عن أماكنهم المفضلة",
+                  "en": "Ask friends for their favorite places"
+                },
+                "durationMinutes": 20,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "زيارة مكان جديد",
+                  "en": "Visit a new place"
+                },
+                "durationMinutes": 180,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "مغامرة كل شهر",
+              "en": "Monthly adventure"
+            },
+            "startMonth": 3,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "عشر زيارات موثقة بالصور.",
+              "en": "Ten visits recorded in photos."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "رحلة يوم واحد",
+                  "en": "Day trip"
+                },
+                "durationMinutes": 300,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "اختيار أجمل صورة",
+                  "en": "Choose the best photo"
+                },
+                "durationMinutes": 15,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

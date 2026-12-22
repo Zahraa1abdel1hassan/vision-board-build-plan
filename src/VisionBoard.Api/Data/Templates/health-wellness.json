@@ -1,0 +1,419 @@
+{
+  "key": "health-wellness",
+  "category": "wellness",
+  "imageKey": "garden",
+  "sortOrder": 2,
+  "featured": true,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "الصحة والعافية",
+        "summary": "حركة ممتعة وغذاء متوازن ونوم أفضل وعناية بالنفس، من غير حرمان.",
+        "boardTitle": "عام العافية ٢٠٢٧",
+        "subtitle": "أعتني بجسدي كما يستحق",
+        "quote": "درهم وقاية خير من قنطار علاج",
+        "quoteSource": "مثل عربي"
+      },
+      "en": {
+        "name": "Health & Wellness",
+        "summary": "Enjoyable movement, balanced food, better sleep and self-care, without deprivation.",
+        "boardTitle": "My 2027 Wellness Year",
+        "subtitle": "Caring for my body as it deserves",
+        "quote": "An ounce of prevention is worth a pound of cure.",
+        "quoteSource": "Proverb"
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "الحركة بانتظام",
+          "en": "Move regularly"
+        },
+        "description": {
+          "ar": "١٥٠ دقيقة من الحركة المعتدلة كل أسبوع.",
+          "en": "150 minutes of moderate movement every week."
+        },
+        "targetMonth": 12,
+        "imageKey": "garden",
+        "stages": [
+          {
+            "title": {
+              "ar": "البداية اللطيفة",
+              "en": "Gentle start"
+            },
+            "startMonth": 1,
+            "endMonth": 3,
+            "expectedOutcome": {
+              "ar": "ثلاث جلسات أسبوعية دون انقطاع.",
+              "en": "Three sessions a week without gaps."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "مشي معتدل",
+                  "en": "Moderate walk"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              },
+              {
+                "title": {
+                  "ar": "تمارين إطالة",
+                  "en": "Stretching"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الاستمرارية",
+              "en": "Consistency"
+            },
+            "startMonth": 4,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "الوصول إلى ١٥٠ دقيقة أسبوعيًا.",
+              "en": "Reach 150 minutes a week."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "نشاط أحبه: سباحة أو دراجة أو مشي",
+                  "en": "An activity I love: swim, cycle or walk"
+                },
+                "durationMinutes": 50,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              },
+              {
+                "title": {
+                  "ar": "تجربة رياضة جديدة",
+                  "en": "Try a new sport"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "غذاء متوازن",
+          "en": "Eat in balance"
+        },
+        "description": {
+          "ar": "وجبات بسيطة محضّرة في البيت معظم الأيام.",
+          "en": "Simple home-cooked meals on most days."
+        },
+        "targetMonth": 9,
+        "imageKey": "home",
+        "stages": [
+          {
+            "title": {
+              "ar": "التخطيط",
+              "en": "Plan"
+            },
+            "startMonth": 1,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "قائمة أسبوعية للوجبات وقائمة تسوق.",
+              "en": "A weekly menu and shopping list."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تخطيط وجبات الأسبوع",
+                  "en": "Plan the week's meals"
+                },
+                "durationMinutes": 25,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تحضير وجبات مسبقًا",
+                  "en": "Prepare meals ahead"
+                },
+                "durationMinutes": 75,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التنويع",
+              "en": "Add variety"
+            },
+            "startMonth": 5,
+            "endMonth": 9,
+            "expectedOutcome": {
+              "ar": "خمس وصفات صحية أتقنها.",
+              "en": "Five healthy recipes I know by heart."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تجربة وصفة صحية جديدة",
+                  "en": "Try a new healthy recipe"
+                },
+                "durationMinutes": 45,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "شراء خضار الموسم",
+                  "en": "Buy seasonal vegetables"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "نوم أعمق",
+          "en": "Sleep better"
+        },
+        "description": {
+          "ar": "سبع إلى ثماني ساعات من النوم في مواعيد ثابتة.",
+          "en": "Seven to eight hours of sleep at regular times."
+        },
+        "targetMonth": 6,
+        "imageKey": "journal",
+        "stages": [
+          {
+            "title": {
+              "ar": "روتين المساء",
+              "en": "Evening routine"
+            },
+            "startMonth": 1,
+            "endMonth": 3,
+            "expectedOutcome": {
+              "ar": "موعد نوم ثابت خمس ليالٍ أسبوعيًا.",
+              "en": "A fixed bedtime five nights a week."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إبعاد الهاتف قبل النوم",
+                  "en": "Put the phone away before bed"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              },
+              {
+                "title": {
+                  "ar": "تهيئة غرفة النوم",
+                  "en": "Prepare the bedroom for sleep"
+                },
+                "durationMinutes": 45,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التثبيت",
+              "en": "Make it last"
+            },
+            "startMonth": 4,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "استيقاظ نشيط معظم الأيام.",
+              "en": "Waking up rested on most days."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تدوين جودة النوم",
+                  "en": "Note how well I slept"
+                },
+                "durationMinutes": 5,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              },
+              {
+                "title": {
+                  "ar": "تعديل ما يزعج نومي",
+                  "en": "Fix one thing that disturbs my sleep"
+                },
+                "durationMinutes": 20,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "الفحوصات الوقائية",
+          "en": "Preventive check-ups"
+        },
+        "description": {
+          "ar": "الاطمئنان على صحتي قبل أن أحتاج إلى علاج.",
+          "en": "Check on my health before I need treatment."
+        },
+        "targetMonth": 4,
+        "imageKey": "notebook",
+        "stages": [
+          {
+            "title": {
+              "ar": "الحجز",
+              "en": "Book"
+            },
+            "startMonth": 1,
+            "endMonth": 2,
+            "expectedOutcome": {
+              "ar": "مواعيد محجوزة وملف صحي مرتب.",
+              "en": "Appointments booked and health records in order."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "حجز الفحص السنوي",
+                  "en": "Book the annual check-up"
+                },
+                "durationMinutes": 15,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "جمع التقارير السابقة",
+                  "en": "Collect earlier reports"
+                },
+                "durationMinutes": 30,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "المتابعة",
+              "en": "Follow up"
+            },
+            "startMonth": 3,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "نتائج واضحة وخطة مع الطبيب.",
+              "en": "Clear results and a plan with my doctor."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "زيارة الطبيب ومناقشة النتائج",
+                  "en": "See the doctor and discuss results"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "فحص الأسنان",
+                  "en": "Dental check-up"
+                },
+                "durationMinutes": 45,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "راحة نفسية",
+          "en": "Emotional wellbeing"
+        },
+        "description": {
+          "ar": "مساحة يومية صغيرة للهدوء والتنفس.",
+          "en": "A small daily space for calm and breath."
+        },
+        "targetMonth": 12,
+        "imageKey": "gratitude",
+        "stages": [
+          {
+            "title": {
+              "ar": "دقائق للهدوء",
+              "en": "Minutes of calm"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "عادة هدوء قصيرة أغلب الأيام.",
+              "en": "A short calming habit on most days."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تمرين تنفس",
+                  "en": "Breathing exercise"
+                },
+                "durationMinutes": 5,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              },
+              {
+                "title": {
+                  "ar": "كتابة ما أشعر به",
+                  "en": "Write down how I feel"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "دعم حقيقي",
+              "en": "Real support"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "أشخاص أستند إليهم وحدود تحمي راحتي.",
+              "en": "People I can lean on and limits that protect my peace."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "مكالمة مع شخص أرتاح إليه",
+                  "en": "Call someone I feel at ease with"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "يوم بلا شاشات",
+                  "en": "A screen-free day"
+                },
+                "durationMinutes": 240,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

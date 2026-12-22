@@ -1,0 +1,92 @@
+<header>
+  <div>
+    <h2 #heading tabindex="-1">{{ t().logHeading }}</h2>
+    <p>{{ t().logIntro }}</p>
+  </div>
+  @if (entries().length) {
+    <span class="summary">{{ i18n.count('completion', entries().length) }} • {{ i18n.duration(minutes()) }}</span>
+  }
+</header>
+<p class="visually-hidden" role="status">{{ status() ? t()[status()!] : '' }}</p>
+
+@if (log.data() && log.failed()) {
+  <p class="stale" role="alert">
+    {{ t().loadFailed }}
+    <button type="button" (click)="log.retry()">{{ t().retry }}</button>
+  </p>
+}
+@if (log.data()) {
+  @if (goals().length > 1) {
+    <div class="chips" role="group" [attr.aria-label]="t().filterByGoal">
+      <button class="chip" type="button" [attr.aria-pressed]="!goalId()" (click)="chooseGoal(null)">{{ t().all }}</button>
+      @for (goal of goals(); track goal.id) {
+        <app-goal-chip
+          [title]="goal.title"
+          [number]="goal.number"
+          [selected]="goal.id === goalId()"
+          (chosen)="chooseGoal(goal.id)"
+        />
+      }
+    </div>
+  }
+
+  @for (day of days().slice(0, shownDays()); track day.date) {
+    <section [attr.aria-labelledby]="'day-' + day.date">
+      <div class="day">
+        <h3 [id]="'day-' + day.date">{{ i18n.fullDate(day.date) }}</h3>
+        @if (day.entries.length) {
+          <span>{{ i18n.count('completion', day.entries.length) }}</span>
+        }
+      </div>
+      @if (day.note) {
+        <p class="note" dir="auto">{{ quoted(day.note) }}</p>
+      }
+      @if (day.entries.length) {
+        <ul>
+          @for (entry of day.entries; track entry.id) {
+            <li>
+              <app-log-entry
+                [entry]="entry"
+                [goalNumber]="goalNumber(entry.goalId)"
+                [isNumeric]="isNumeric(entry.goalId)"
+                (changed)="entryChanged('saved')"
+                (undone)="entryChanged('entryUndone')"
+              />
+            </li>
+          }
+        </ul>
+      }
+    </section>
+  } @empty {
+    <p class="empty">{{ t().logEmpty }}</p>
+  }
+  @if (days().length > shownDays()) {
+    <button class="secondary" type="button" (click)="showEarlier()">{{ t().showEarlier }}</button>
+  }
+
+  <form [formGroup]="noteForm" (ngSubmit)="saveNote()">
+    <div class="field">
+      <label for="daily-note">{{ t().todayNote }}</label>
+      <input
+        id="daily-note"
+        type="text"
+        dir="auto"
+        maxlength="1000"
+        autocomplete="off"
+        formControlName="text"
+        [placeholder]="t().notePlaceholder"
+      />
+    </div>
+    <button class="primary" type="submit" [disabled]="savingNote()">{{ t().saveNote }}</button>
+    @if (noteFailed()) {
+      <p class="error" role="alert">{{ t().saveFailed }}</p>
+    } @else if (noteSaved()) {
+      <p class="hint" aria-hidden="true">{{ t().saved }}</p>
+    }
+  </form>
+} @else if (log.failed()) {
+  <p role="alert">{{ t().loadFailed }}</p>
+  <button class="primary" type="button" (click)="log.retry()">{{ t().retry }}</button>
+} @else {
+  <p role="status">{{ t().loading }}</p>
+}

@@ -1,0 +1,54 @@
+@let g = goal().controls;
+<header>
+  <h2>{{ i18n.number(number()) }}. <bdi>{{ g.title.value || t().newGoal }}</bdi></h2>
+  <button class="icon-button danger" type="button" [attr.aria-label]="t().removeGoal + ' ' + g.title.value" (click)="removed.emit()">
+    <app-icon name="delete" />
+  </button>
+</header>
+
+<div class="details" [formGroup]="goal()">
+  <div class="field wide">
+    <label for="goal-title">{{ t().goalTitle }}</label>
+    <input id="goal-title" formControlName="title" dir="auto" [attr.aria-invalid]="g.title.touched && g.title.invalid" aria-describedby="goal-title-error" />
+    <app-field-error id="goal-title-error" [errors]="g.title.touched ? g.title.errors : null" />
+  </div>
+  <div class="field wide">
+    <label for="goal-description">{{ t().description }}</label>
+    <textarea id="goal-description" formControlName="description" rows="2" dir="auto" [attr.aria-invalid]="g.description.invalid" aria-describedby="goal-description-error"></textarea>
+    <app-field-error id="goal-description-error" [errors]="g.description.errors" />
+  </div>
+  <div class="field wide">
+    <label for="goal-month">{{ t().targetMonth }}</label>
+    <select id="goal-month" formControlName="targetMonth">
+      @for (month of i18n.months(); track $index) {
+        <option [ngValue]="$index + 1">{{ month }}</option>
+      }
+    </select>
+  </div>
+  <div class="field">
+    <label for="goal-target">{{ t().numericTarget }}</label>
+    <input appNumber id="goal-target" formControlName="numericTarget" [attr.aria-invalid]="g.numericTarget.touched && g.numericTarget.invalid" aria-describedby="goal-target-error" />
+    <app-field-error id="goal-target-error" [errors]="g.numericTarget.touched ? g.numericTarget.errors : null" />
+  </div>
+  <div class="field">
+    <label for="goal-unit">{{ t().unit }}</label>
+    <input id="goal-unit" formControlName="unit" dir="auto" [attr.aria-invalid]="g.unit.touched && (g.unit.invalid || goal().hasError('unit'))" aria-describedby="goal-unit-hint goal-unit-error" />
+    <p class="hint" id="goal-unit-hint">{{ t().unitHint }}</p>
+    <app-field-error id="goal-unit-error" [errors]="g.unit.touched ? (g.unit.errors ?? goal().errors) : null" />
+  </div>
+  <app-picture-picker class="wide" [photoId]="g.photoId" [imageKey]="g.imageKey" (uploaded)="uploaded.emit($event)" />
+</div>
+
+<h3>{{ t().stagesHeading }}</h3>
+@for (stage of g.stages.controls; track stage) {
+  <app-stage-editor
+    [stage]="stage"
+    [number]="$index + 1"
+    [isNumeric]="g.numericTarget.value !== null"
+    [removals]="removals()"
+    (removed)="removals().remove(g.stages, $index)"
+  />
+}
+@if (g.stages.length < limits.stages) {
+  <button class="secondary" type="button" (click)="addStage()"><app-icon name="add" />{{ t().addStage }}</button>
+}

@@ -1,0 +1,93 @@
+@let id = 'stage-' + number();
+@let s = stage().controls;
+<fieldset [formGroup]="stage()">
+  <legend>{{ i18n.text('stageNumber', { n: i18n.number(number()) }) }}</legend>
+  <button class="icon-button danger remove" type="button" [attr.aria-label]="t().removeStage + ' ' + s.title.value" (click)="removed.emit()">
+    <app-icon name="delete" />
+  </button>
+
+  <div class="field wide">
+    <label [for]="id + '-title'">{{ t().stageTitle }}</label>
+    <input [id]="id + '-title'" formControlName="title" dir="auto" [attr.aria-invalid]="s.title.touched && s.title.invalid" [attr.aria-describedby]="id + '-title-error'" />
+    <app-field-error [id]="id + '-title-error'" [errors]="s.title.touched ? s.title.errors : null" />
+  </div>
+  <div class="field">
+    <label [for]="id + '-start'">{{ t().startMonth }}</label>
+    <select [id]="id + '-start'" formControlName="startMonth">
+      @for (month of i18n.months(); track $index) {
+        <option [ngValue]="$index + 1">{{ month }}</option>
+      }
+    </select>
+  </div>
+  <div class="field">
+    <label [for]="id + '-end'">{{ t().endMonth }}</label>
+    <select [id]="id + '-end'" formControlName="endMonth" [attr.aria-invalid]="stage().hasError('months')" [attr.aria-describedby]="id + '-end-error'">
+      @for (month of i18n.months(); track $index) {
+        <option [ngValue]="$index + 1">{{ month }}</option>
+      }
+    </select>
+    <app-field-error [id]="id + '-end-error'" [errors]="stage().errors" />
+  </div>
+  <div class="field wide">
+    <label [for]="id + '-outcome'">{{ t().expectedOutcome }}</label>
+    <textarea [id]="id + '-outcome'" formControlName="expectedOutcome" rows="2" dir="auto" [attr.aria-invalid]="s.expectedOutcome.invalid" [attr.aria-describedby]="id + '-outcome-error'"></textarea>
+    <app-field-error [id]="id + '-outcome-error'" [errors]="s.expectedOutcome.errors" />
+  </div>
+  @if (isNumeric()) {
+    <div class="field wide">
+      <label [for]="id + '-total'">{{ t().cumulativeTarget }}</label>
+      <input appNumber [id]="id + '-total'" formControlName="cumulativeTarget" [attr.aria-invalid]="s.cumulativeTarget.touched && s.cumulativeTarget.invalid" [attr.aria-describedby]="id + '-total-error'" />
+      <app-field-error [id]="id + '-total-error'" [errors]="s.cumulativeTarget.touched ? s.cumulativeTarget.errors : null" />
+    </div>
+  }
+
+  <ul class="wide" formArrayName="tasks">
+    @for (task of s.tasks.controls; track task) {
+      @let taskId = id + '-task-' + ($index + 1);
+      @let c = task.controls;
+      <li [formGroupName]="$index">
+        <div class="field wide title">
+          <label [for]="taskId + '-title'">{{ i18n.text('taskNumber', { n: i18n.number($index + 1) }) }}</label>
+          <div class="row">
+            <input [id]="taskId + '-title'" formControlName="title" dir="auto" [attr.aria-invalid]="c.title.touched && c.title.invalid" [attr.aria-describedby]="taskId + '-title-error'" />
+            <button class="icon-button danger" type="button" [attr.aria-label]="t().removeTask + ' ' + c.title.value" (click)="removals().remove(s.tasks, $index)">
+              <app-icon name="delete" />
+            </button>
+          </div>
+          <app-field-error [id]="taskId + '-title-error'" [errors]="c.title.touched ? c.title.errors : null" />
+        </div>
+        <div class="field">
+          <label [for]="taskId + '-minutes'">{{ t().minutes }}</label>
+          <input appNumber [id]="taskId + '-minutes'" formControlName="durationMinutes" [attr.aria-invalid]="c.durationMinutes.touched && c.durationMinutes.invalid" [attr.aria-describedby]="taskId + '-minutes-error'" />
+          <app-field-error [id]="taskId + '-minutes-error'" [errors]="c.durationMinutes.touched ? c.durationMinutes.errors : null" />
+        </div>
+        <div class="field">
+          <label [for]="taskId + '-repeat'">{{ t().frequency }}</label>
+          <select [id]="taskId + '-repeat'" formControlName="repeat">
+            <option value="Once">{{ t().once }}</option>
+            <option value="Daily">{{ t().daily }}</option>
+            <option value="Weekly">{{ t().weekly }}</option>
+            <option value="Monthly">{{ t().monthly }}</option>
+          </select>
+        </div>
+        @if (c.repeat.value === 'Weekly' || c.repeat.value === 'Monthly') {
+          <div class="field">
+            <label [for]="taskId + '-times'">{{ c.repeat.value === 'Weekly' ? t().timesPerWeek : t().timesPerMonth }}</label>
+            <input appNumber [id]="taskId + '-times'" formControlName="timesPerPeriod" [attr.aria-invalid]="c.timesPerPeriod.touched && c.timesPerPeriod.invalid" [attr.aria-describedby]="taskId + '-times-error'" />
+            <app-field-error [id]="taskId + '-times-error'" [errors]="c.timesPerPeriod.touched ? c.timesPerPeriod.errors : null" />
+          </div>
+        }
+        @if (isNumeric()) {
+          <div class="field">
+            <label [for]="taskId + '-amount'">{{ t().amount }}</label>
+            <input appNumber [id]="taskId + '-amount'" formControlName="amount" [attr.aria-invalid]="c.amount.touched && c.amount.invalid" [attr.aria-describedby]="taskId + '-amount-error'" />
+            <app-field-error [id]="taskId + '-amount-error'" [errors]="c.amount.touched ? c.amount.errors : null" />
+          </div>
+        }
+      </li>
+    }
+  </ul>
+  @if (s.tasks.length < limits.tasks) {
+    <button class="secondary wide add" type="button" (click)="addTask()"><app-icon name="add" />{{ t().addTask }}</button>
+  }
+</fieldset>

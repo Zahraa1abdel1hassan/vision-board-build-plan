@@ -1,0 +1,78 @@
+main {
+  display: grid;
+  place-items: center;
+  inline-size: 100%;
+}
+
+form {
+  inline-size: 100%;
+}
+
+.page {
+  display: grid;
+  gap: 1rem;
+}
+
+header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.back {
+  justify-self: start;
+}
+
+h2 {
+  margin-block-end: 0.5rem;
+  font: 600 1rem/1.5rem var(--font-body);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+app-goal-chip.invalid {
+  border-radius: 999px;
+  outline: 2px solid var(--error);
+}
+
+// Stays in reach while the page scrolls.
+.actions {
+  position: sticky;
+  inset-block-end: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin: auto -1rem -1.25rem;
+  padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+  border-block-start: 1px solid var(--outline-variant);
+  background: var(--surface);
+
+  .primary {
+    margin-inline-start: auto;
+  }
+
+  [role='status'] {
+    display: flex;
+    flex: 1 1 14rem;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (min-width: 60rem) {
+  .actions {
+    margin: auto -1.5rem -1.5rem;
+    padding-inline: 1.5rem;
+  }
+}

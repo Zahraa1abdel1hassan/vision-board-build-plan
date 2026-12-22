@@ -1,0 +1,84 @@
+<main class="sheet" appPageFocus>
+  <header>
+    <div>
+      <h1>{{ t().templates }}</h1>
+      <p class="script" lang="en" dir="ltr">{{ t().templatesScript }}</p>
+      <p class="intro">{{ t().templatesIntro }}</p>
+    </div>
+    <div class="buttons">
+      @if (store.board()) {
+        <a class="secondary" routerLink="/"><app-icon name="cover" />{{ t().myNotebook }}</a>
+      }
+      <app-language-toggle />
+      <app-logout-button />
+    </div>
+  </header>
+
+  <div class="tools">
+    <div class="field search">
+      <label for="search">{{ t().search }}</label>
+      <input
+        #search
+        id="search"
+        type="search"
+        maxlength="100"
+        dir="auto"
+        [value]="q() ?? ''"
+        (input)="this.search(search.value)"
+      />
+    </div>
+    <div class="field">
+      <label for="language">{{ t().templateLanguage }}</label>
+      <select #language id="language" [value]="this.language()" (change)="setQuery({ lang: language.value })">
+        <option value="ar" [selected]="this.language() === 'ar'">{{ t().arabic }}</option>
+        <option value="en" [selected]="this.language() === 'en'">{{ t().english }}</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="chips" role="group" [attr.aria-label]="t().categories">
+    @for (filter of filters(); track filter.key) {
+      <button
+        class="chip"
+        type="button"
+        [attr.aria-pressed]="(category() ?? '') === filter.key"
+        (click)="setQuery({ category: filter.key || null })"
+      >
+        {{ filter.name }} ({{ i18n.number(filter.count) }})
+      </button>
+    }
+  </div>
+
+  <app-apply-template #apply />
+
+  @if (templates.failed()) {
+    <div class="message">
+      <p role="alert">{{ t().loadFailed }}</p>
+      <button class="primary" type="button" (click)="templates.retry(); categories.retry()">{{ t().retry }}</button>
+    </div>
+  } @else if (!templates.data()) {
+    <p role="status">{{ t().loading }}</p>
+  } @else {
+    <ul>
+      @for (item of shown(); track item.template.id) {
+        <li>
+          <app-template-card
+            [template]="item.template"
+            [number]="item.number"
+            [language]="this.language()"
+            [busy]="apply.busy()"
+            (used)="apply.applyAndOpen(item.template.id, this.language())"
+          />
+        </li>
+      }
+    </ul>
+    @if (!shown().length) {
+      <div class="message">
+        <p role="status">{{ t().noTemplates }}</p>
+        <button class="secondary" type="button" (click)="search.value = ''; setQuery({ q: null, category: null })">
+          {{ t().clearFilters }}
+        </button>
+      </div>
+    }
+  }
+</main>

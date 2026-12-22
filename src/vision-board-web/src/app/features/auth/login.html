@@ -1,0 +1,52 @@
+<div class="intro">
+  <h2>{{ t().loginHeading }}</h2>
+  <p>{{ t().loginIntro }}</p>
+</div>
+
+@if (justRegistered) {
+  <p class="notice" role="status">{{ t().registered }}</p>
+}
+
+<form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+  @let emailError = controlError(form.controls.email);
+  <div class="field">
+    <label for="email">{{ t().email }}</label>
+    <input
+      id="email"
+      type="email"
+      formControlName="email"
+      autocomplete="username"
+      dir="ltr"
+      [attr.aria-invalid]="!!emailError"
+      aria-describedby="email-error"
+    />
+    <p class="error" id="email-error">{{ emailError ? t()[emailError] : '' }}</p>
+  </div>
+
+  @let passwordError = controlError(form.controls.password);
+  <div class="field">
+    <label for="password">{{ t().password }}</label>
+    <div class="with-toggle">
+      <input
+        #password
+        id="password"
+        type="password"
+        formControlName="password"
+        autocomplete="current-password"
+        dir="ltr"
+        [attr.aria-invalid]="!!passwordError"
+        aria-describedby="password-error"
+      />
+      <app-password-toggle [target]="password" />
+    </div>
+    <p class="error" id="password-error">{{ passwordError ? t()[passwordError] : '' }}</p>
+  </div>
+
+  <label class="check">
+    <input type="checkbox" formControlName="rememberMe" />
+    {{ t().rememberMe }}
+  </label>
+
+  <p class="error" role="alert">{{ error() ? t()[error()!] : '' }}</p>
+  <button class="primary" type="submit" [disabled]="busy()">{{ t().loginSubmit }}</button>
+</form>

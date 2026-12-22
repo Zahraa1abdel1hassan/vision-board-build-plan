@@ -1,0 +1,11 @@
+<!-- Faint palm-leaf shadows on the desk behind the notebook. -->
+<div class="desk" aria-hidden="true">
+  @for (leaf of ['top', 'bottom']; track leaf) {
+    <svg [attr.class]="leaf" viewBox="0 0 320 320" fill="currentColor">
+      <path
+        d="M320,0 C250,28 190,82 145,148 C185,112 242,84 302,74 C242,108 188,154 148,214 C194,174 252,148 314,142 C258,170 208,210 174,262 C222,226 274,208 320,206 L320,0 Z"
+      />
+    </svg>
+  }
+</div>
+<router-outlet />

@@ -1,0 +1,359 @@
+{
+  "key": "financial-freedom",
+  "category": "career-finance",
+  "imageKey": "planner",
+  "sortOrder": 7,
+  "featured": true,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "الاستقلال المالي",
+        "summary": "ميزانية واضحة وصندوق طوارئ وسداد للديون وتنويع للدخل.",
+        "boardTitle": "حريتي المالية ٢٠٢٧",
+        "subtitle": "قرارات صغيرة وراحة كبيرة",
+        "quote": "القرش الأبيض ينفع في اليوم الأسود",
+        "quoteSource": "مثل عربي"
+      },
+      "en": {
+        "name": "Financial Freedom",
+        "summary": "A clear budget, an emergency fund, less debt and more than one income.",
+        "boardTitle": "My 2027 Financial Freedom",
+        "subtitle": "Small decisions, great peace of mind",
+        "quote": "A coin saved in good times helps in hard times.",
+        "quoteSource": "Arabic proverb"
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "ميزانية أتحكم بها",
+          "en": "A budget I control"
+        },
+        "description": {
+          "ar": "معرفة أين يذهب كل مبلغ.",
+          "en": "Know where every amount goes."
+        },
+        "targetMonth": 4,
+        "imageKey": "planner",
+        "stages": [
+          {
+            "title": {
+              "ar": "الوضوح",
+              "en": "Clarity"
+            },
+            "startMonth": 1,
+            "endMonth": 2,
+            "expectedOutcome": {
+              "ar": "صورة كاملة للدخل والمصروف.",
+              "en": "A full picture of income and spending."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تسجيل المصروفات",
+                  "en": "Record expenses"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              },
+              {
+                "title": {
+                  "ar": "جمع كل الفواتير والاشتراكات",
+                  "en": "List all bills and subscriptions"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الالتزام",
+              "en": "Commit"
+            },
+            "startMonth": 3,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "شهران ضمن الميزانية.",
+              "en": "Two months within budget."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إعداد ميزانية الشهر",
+                  "en": "Set the month's budget"
+                },
+                "durationMinutes": 40,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "مقارنة الفعلي بالمخطط",
+                  "en": "Compare actual with planned"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "صندوق طوارئ",
+          "en": "Emergency fund"
+        },
+        "description": {
+          "ar": "ادخار ٣٦٠٠ لا تُمس إلا للضرورة.",
+          "en": "Save 3,600, touched only when truly needed."
+        },
+        "targetMonth": 12,
+        "imageKey": "notebook",
+        "stages": [
+          {
+            "title": {
+              "ar": "الأساس",
+              "en": "Base"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "ادخار ١٨٠٠.",
+              "en": "1,800 saved."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تحويل ٣٠٠ إلى صندوق الطوارئ",
+                  "en": "Transfer 300 to the emergency fund"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 300
+              },
+              {
+                "title": {
+                  "ar": "فتح حساب منفصل للصندوق",
+                  "en": "Open a separate account for it"
+                },
+                "durationMinutes": 45,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 1800
+          },
+          {
+            "title": {
+              "ar": "الاكتمال",
+              "en": "Complete"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "ادخار ٣٦٠٠.",
+              "en": "3,600 saved."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تحويل ٣٠٠ إلى صندوق الطوارئ",
+                  "en": "Transfer 300 to the emergency fund"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 300
+              },
+              {
+                "title": {
+                  "ar": "مراجعة رصيد الصندوق",
+                  "en": "Check the fund's balance"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 3600
+          }
+        ],
+        "numericTarget": 3600,
+        "unit": {
+          "ar": "وحدة نقدية",
+          "en": "currency units"
+        }
+      },
+      {
+        "title": {
+          "ar": "تخفيف الديون",
+          "en": "Reduce my debts"
+        },
+        "description": {
+          "ar": "سداد أصغر دين كاملًا ثم الانتقال لما بعده.",
+          "en": "Clear the smallest debt, then move to the next."
+        },
+        "targetMonth": 10,
+        "imageKey": "desk",
+        "stages": [
+          {
+            "title": {
+              "ar": "الترتيب",
+              "en": "Get organized"
+            },
+            "startMonth": 1,
+            "endMonth": 3,
+            "expectedOutcome": {
+              "ar": "قائمة ديون مرتبة وخطة سداد.",
+              "en": "An ordered list of debts and a repayment plan."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "كتابة كل دين وموعده",
+                  "en": "List every debt and due date"
+                },
+                "durationMinutes": 45,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "دفعة شهرية ثابتة",
+                  "en": "Make the fixed monthly payment"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "السداد",
+              "en": "Pay down"
+            },
+            "startMonth": 4,
+            "endMonth": 10,
+            "expectedOutcome": {
+              "ar": "إغلاق دين واحد على الأقل.",
+              "en": "At least one debt closed."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "دفعة إضافية على أصغر دين",
+                  "en": "Extra payment on the smallest debt"
+                },
+                "durationMinutes": 10,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تجنب شراء بالتقسيط",
+                  "en": "Skip one installment purchase"
+                },
+                "durationMinutes": 5,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "مصدر دخل إضافي",
+          "en": "A second income"
+        },
+        "description": {
+          "ar": "تحويل مهارة أملكها إلى دخل.",
+          "en": "Turn a skill I have into income."
+        },
+        "targetMonth": 11,
+        "imageKey": "studio",
+        "stages": [
+          {
+            "title": {
+              "ar": "اختبار الفكرة",
+              "en": "Test the idea"
+            },
+            "startMonth": 3,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "أول عميل يدفع.",
+              "en": "A first paying customer."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "سؤال ثلاثة عملاء محتملين",
+                  "en": "Talk to three possible customers"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تجهيز عرض الخدمة",
+                  "en": "Prepare the service offer"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "العمل على العينة الأولى",
+                  "en": "Work on the first sample"
+                },
+                "durationMinutes": 60,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التثبيت",
+              "en": "Stabilize"
+            },
+            "startMonth": 7,
+            "endMonth": 11,
+            "expectedOutcome": {
+              "ar": "دخل إضافي ثلاثة أشهر متتالية.",
+              "en": "Extra income three months in a row."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "التواصل مع عميل جديد",
+                  "en": "Contact a new customer"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تسجيل الدخل والتكاليف",
+                  "en": "Record income and costs"
+                },
+                "durationMinutes": 20,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

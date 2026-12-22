@@ -1,0 +1,122 @@
+.notebook {
+  display: grid;
+  inline-size: 100%;
+  max-inline-size: 61.25rem;
+  overflow: hidden;
+  border: 1px solid var(--outline-variant);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--notebook-shadow);
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem 1.25rem;
+}
+
+.cover {
+  background: var(--surface-container-low);
+}
+
+header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+// On phones the notebook is a single page, so the cover shrinks to its title.
+.photos,
+blockquote,
+app-spiral-binding {
+  display: none;
+}
+
+nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid var(--outline-variant);
+  border-radius: 999px;
+  background: var(--surface-container);
+
+  a {
+    display: grid;
+    place-items: center;
+    min-block-size: 2.75rem;
+    border-radius: 999px;
+    color: var(--on-surface-variant);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  a:hover {
+    background: var(--surface-container-high);
+  }
+
+  a.active {
+    background: var(--primary);
+    color: var(--on-primary);
+  }
+}
+
+@media (min-width: 52rem) {
+  .notebook {
+    grid-template-columns: 1fr 36px 1.05fr;
+  }
+
+  .page {
+    padding: 2rem;
+  }
+
+  .cover {
+    justify-content: space-between;
+  }
+
+  .form-page {
+    justify-content: center;
+  }
+
+  .photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+
+    img {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border: 1px solid var(--outline-variant);
+      border-radius: 14px;
+    }
+  }
+
+  blockquote {
+    display: grid;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 1rem;
+    border: 1px solid var(--outline-variant);
+    border-radius: 14px;
+    background: var(--surface);
+
+    p {
+      font: 700 1.375rem/1.875rem var(--font-display);
+      text-wrap: pretty;
+    }
+
+    footer {
+      color: var(--on-surface-variant);
+      font-size: 0.75rem;
+    }
+  }
+
+  app-spiral-binding {
+    display: flex;
+  }
+}

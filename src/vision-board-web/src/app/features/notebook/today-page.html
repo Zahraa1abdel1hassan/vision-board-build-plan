@@ -1,0 +1,86 @@
+@if (today.data(); as data) {
+  <header>
+    <div>
+      <h2>{{ t().todayHeading }}</h2>
+      <p>{{ i18n.fullDate(data.date) }}</p>
+    </div>
+    @if (data.due.length) {
+      <span class="summary">{{ i18n.count('remaining', data.due.length) }} • {{ i18n.duration(minutes()) }}</span>
+    }
+  </header>
+}
+
+<!-- Always present, so that screen readers announce changes to it. -->
+<div class="banner" #banner tabindex="-1" [class.shown]="message()">
+  <p role="status">
+    @if (message(); as message) {
+      {{ i18n.text(message.key, { title: '' }) }}<bdi>{{ message.title }}</bdi>
+    }
+  </p>
+  @if (message()?.undo; as completion) {
+    <button class="undo" type="button" [disabled]="busy().has(completion.id)" (click)="undo(completion)">{{ t().undo }}</button>
+  }
+</div>
+@if (failure(); as key) {
+  <p class="error" role="alert">{{ t()[key] }}</p>
+} @else if (today.data() && today.failed()) {
+  <p class="stale" role="alert">
+    {{ t().loadFailed }}
+    <button type="button" (click)="today.retry()">{{ t().retry }}</button>
+  </p>
+}
+
+@if (today.data(); as data) {
+  @if (data.due.length) {
+    <ul class="due">
+      @for (task of data.due; track task.taskId) {
+        <li>
+          <app-today-task
+            [task]="task"
+            [goalNumber]="goalNumber(task.goalId)"
+            [busy]="busy().has(task.taskId)"
+            (completed)="complete(task)"
+          />
+        </li>
+      }
+    </ul>
+  } @else {
+    <div class="empty">
+      <p>{{ emptyMessage() }}</p>
+      <a class="secondary" routerLink="/plan">{{ t().openPlan }}</a>
+    </div>
+  }
+
+  @if (data.completed.length) {
+    <section aria-labelledby="completed-today">
+      <h3 id="completed-today">{{ i18n.text('completedToday', { n: i18n.number(data.completed.length) }) }}</h3>
+      <ul>
+        @for (completion of data.completed; track completion.id) {
+          <li class="completed">
+            <span class="tick" aria-hidden="true"><app-icon name="check" /></span>
+            <span class="title" [id]="'title-' + completion.id"><bdi>{{ completion.taskTitle }}</bdi></span>
+            <span class="minutes">{{ i18n.count('minute', completion.durationMinutes) }}</span>
+            <button
+              class="undo"
+              type="button"
+              [id]="'undo-' + completion.id"
+              [attr.aria-labelledby]="'undo-' + completion.id + ' title-' + completion.id"
+              [disabled]="busy().has(completion.id)"
+              (click)="undo(completion)"
+            >{{ t().undo }}</button>
+          </li>
+        }
+      </ul>
+    </section>
+  }
+  @if (data.due.length) {
+    <p class="hint">{{ t().todayHint }}</p>
+  }
+} @else if (today.failed()) {
+  <h2>{{ t().todayHeading }}</h2>
+  <p role="alert">{{ t().loadFailed }}</p>
+  <button class="primary" type="button" (click)="today.retry()">{{ t().retry }}</button>
+} @else {
+  <h2>{{ t().todayHeading }}</h2>
+  <p role="status">{{ t().loading }}</p>
+}

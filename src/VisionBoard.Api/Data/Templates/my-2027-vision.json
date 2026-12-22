@@ -1,0 +1,471 @@
+{
+  "key": "my-2027-vision",
+  "category": "yearly-vision",
+  "imageKey": "notebook",
+  "sortOrder": 0,
+  "featured": true,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "رؤيتي لعام ٢٠٢٧",
+        "summary": "لوحة رؤية سنوية متكاملة تجمع الروح والمهارة والجسد والقراءة والبيت.",
+        "boardTitle": "رؤيتي لعام ٢٠٢٧",
+        "subtitle": "عام من الخطوات الهادئة",
+        "quote": "أحب الأعمال إلى الله أدومها وإن قلّ",
+        "quoteSource": "حديث شريف"
+      },
+      "en": {
+        "name": "My 2027 Vision",
+        "summary": "A complete yearly vision covering spirit, skills, health, reading and home.",
+        "boardTitle": "My Vision for 2027",
+        "subtitle": "A year of gentle steps",
+        "quote": "The most beloved deeds to God are the most consistent, even if small.",
+        "quoteSource": "Hadith"
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "حفظ القرآن ومراجعته",
+          "en": "Memorize and review the Quran"
+        },
+        "description": {
+          "ar": "ورد ثابت من الحفظ والمراجعة بمعدل ٣٥ صفحة شهريًا.",
+          "en": "A steady routine of memorizing and reviewing 35 pages a month."
+        },
+        "targetMonth": 10,
+        "imageKey": "notebook",
+        "stages": [
+          {
+            "title": {
+              "ar": "التأسيس",
+              "en": "Foundation"
+            },
+            "startMonth": 1,
+            "endMonth": 3,
+            "expectedOutcome": {
+              "ar": "إتمام ١٠٥ صفحات حفظًا ومراجعة.",
+              "en": "105 pages memorized or reviewed."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إنهاء ورد الشهر: ٣٥ صفحة",
+                  "en": "Finish this month's 35 pages"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 35
+              },
+              {
+                "title": {
+                  "ar": "جلسة حفظ قصيرة",
+                  "en": "Short memorization session"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              }
+            ],
+            "cumulativeTarget": 105
+          },
+          {
+            "title": {
+              "ar": "البناء التراكمي",
+              "en": "Building up"
+            },
+            "startMonth": 4,
+            "endMonth": 7,
+            "expectedOutcome": {
+              "ar": "الوصول إلى ٢٤٥ صفحة مع تثبيت ما سبق.",
+              "en": "245 pages reached, with earlier pages kept fresh."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إنهاء ورد الشهر: ٣٥ صفحة",
+                  "en": "Finish this month's 35 pages"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 35
+              },
+              {
+                "title": {
+                  "ar": "تسميع أسبوعي مع شريك",
+                  "en": "Weekly recitation with a partner"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 245
+          },
+          {
+            "title": {
+              "ar": "الإتمام والتثبيت",
+              "en": "Completion"
+            },
+            "startMonth": 8,
+            "endMonth": 10,
+            "expectedOutcome": {
+              "ar": "الوصول إلى ٣٥٠ صفحة متقنة.",
+              "en": "350 pages completed with confidence."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إنهاء ورد الشهر: ٣٥ صفحة",
+                  "en": "Finish this month's 35 pages"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1,
+                "amount": 35
+              },
+              {
+                "title": {
+                  "ar": "مراجعة الصفحات الأضعف",
+                  "en": "Review the weakest pages"
+                },
+                "durationMinutes": 25,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              }
+            ],
+            "cumulativeTarget": 350
+          }
+        ],
+        "numericTarget": 350,
+        "unit": {
+          "ar": "صفحة",
+          "en": "pages"
+        }
+      },
+      {
+        "title": {
+          "ar": "تطوير المهارات المهنية",
+          "en": "Grow my professional skills"
+        },
+        "description": {
+          "ar": "تعلّم مهارة واحدة بعمق وتطبيقها في مشروع حقيقي.",
+          "en": "Learn one skill in depth and use it in a real project."
+        },
+        "targetMonth": 9,
+        "imageKey": "desk",
+        "stages": [
+          {
+            "title": {
+              "ar": "التعلّم",
+              "en": "Learn"
+            },
+            "startMonth": 1,
+            "endMonth": 5,
+            "expectedOutcome": {
+              "ar": "إنهاء دورة كاملة مع ملاحظات منظمة.",
+              "en": "One full course finished, with organized notes."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "اختيار الدورة المناسبة",
+                  "en": "Choose the right course"
+                },
+                "durationMinutes": 45,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "درس تطبيقي من الدورة",
+                  "en": "One practical course lesson"
+                },
+                "durationMinutes": 25,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التطبيق",
+              "en": "Apply"
+            },
+            "startMonth": 6,
+            "endMonth": 9,
+            "expectedOutcome": {
+              "ar": "مشروع منجز يمكن عرضه على الآخرين.",
+              "en": "A finished project worth showing."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "العمل على المشروع",
+                  "en": "Work on the project"
+                },
+                "durationMinutes": 60,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "طلب ملاحظات من زميل",
+                  "en": "Ask a colleague for feedback"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "اللياقة الصباحية",
+          "en": "Morning fitness"
+        },
+        "description": {
+          "ar": "بدء اليوم بالحركة حتى تصبح عادة لا تحتاج إلى تفكير.",
+          "en": "Start the day moving until it needs no thought."
+        },
+        "targetMonth": 12,
+        "imageKey": "garden",
+        "stages": [
+          {
+            "title": {
+              "ar": "تثبيت العادة",
+              "en": "Set the habit"
+            },
+            "startMonth": 1,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "أربعة صباحات نشطة أسبوعيًا.",
+              "en": "Four active mornings a week."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "مشي صباحي في الهواء الطلق",
+                  "en": "Morning walk outdoors"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 4
+              },
+              {
+                "title": {
+                  "ar": "تجهيز ملابس الرياضة مساءً",
+                  "en": "Lay out workout clothes at night"
+                },
+                "durationMinutes": 5,
+                "frequency": "Weekly",
+                "timesPerPeriod": 4
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "زيادة القوة",
+              "en": "Build strength"
+            },
+            "startMonth": 5,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "مشي أطول وتمارين قوة منتظمة.",
+              "en": "Longer walks and regular strength work."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "مشي سريع",
+                  "en": "Brisk walk"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 4
+              },
+              {
+                "title": {
+                  "ar": "تمارين قوة منزلية",
+                  "en": "Strength exercises at home"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "قراءة ٢٤ كتابًا",
+          "en": "Read 24 books"
+        },
+        "description": {
+          "ar": "كتابان كل شهر مع خلاصة قصيرة لكل كتاب.",
+          "en": "Two books a month, with a short summary of each."
+        },
+        "targetMonth": 12,
+        "imageKey": "books",
+        "stages": [
+          {
+            "title": {
+              "ar": "النصف الأول",
+              "en": "First half"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "إنهاء ١٢ كتابًا.",
+              "en": "12 books finished."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إنهاء كتاب وتدوين خلاصته",
+                  "en": "Finish a book and note its summary"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2,
+                "amount": 1
+              },
+              {
+                "title": {
+                  "ar": "قراءة قبل النوم",
+                  "en": "Read before sleep"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              }
+            ],
+            "cumulativeTarget": 12
+          },
+          {
+            "title": {
+              "ar": "النصف الثاني",
+              "en": "Second half"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "إنهاء ٢٤ كتابًا وقائمة بأفضل خمسة.",
+              "en": "24 books finished and a personal top five."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إنهاء كتاب وتدوين خلاصته",
+                  "en": "Finish a book and note its summary"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2,
+                "amount": 1
+              },
+              {
+                "title": {
+                  "ar": "قراءة قبل النوم",
+                  "en": "Read before sleep"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              }
+            ],
+            "cumulativeTarget": 24
+          }
+        ],
+        "numericTarget": 24,
+        "unit": {
+          "ar": "كتاب",
+          "en": "books"
+        }
+      },
+      {
+        "title": {
+          "ar": "ترتيب المنزل وتجديده",
+          "en": "Refresh my home"
+        },
+        "description": {
+          "ar": "بيت أخفّ وأهدأ، غرفة بعد غرفة.",
+          "en": "A lighter, calmer home, one room at a time."
+        },
+        "targetMonth": 6,
+        "imageKey": "home",
+        "stages": [
+          {
+            "title": {
+              "ar": "التخفيف",
+              "en": "Declutter"
+            },
+            "startMonth": 1,
+            "endMonth": 3,
+            "expectedOutcome": {
+              "ar": "كل غرفة خالية مما لا نحتاجه.",
+              "en": "Every room free of what we no longer need."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "فرز رف أو درج واحد",
+                  "en": "Sort one shelf or drawer"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "إيصال صندوق للتبرع",
+                  "en": "Drop off a donation box"
+                },
+                "durationMinutes": 45,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التجديد",
+              "en": "Renew"
+            },
+            "startMonth": 4,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "ركن مريح في كل غرفة.",
+              "en": "One comfortable corner in every room."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "وضع ميزانية للتجديد",
+                  "en": "Set a refresh budget"
+                },
+                "durationMinutes": 30,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تنفيذ تحسين صغير",
+                  "en": "Complete one small improvement"
+                },
+                "durationMinutes": 90,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

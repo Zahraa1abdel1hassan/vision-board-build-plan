@@ -1,0 +1,341 @@
+{
+  "key": "academic-success",
+  "category": "learning",
+  "imageKey": "books",
+  "sortOrder": 1,
+  "featured": true,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "النجاح الأكاديمي",
+        "summary": "تنظيم الدراسة والمراجعة والقراءة والاستعداد للامتحانات دون ضغط اللحظة الأخيرة.",
+        "boardTitle": "عامي الدراسي ٢٠٢٧",
+        "subtitle": "أتعلّم بهدوء وأتقدّم بثبات",
+        "quote": "من جدّ وجد، ومن زرع حصد",
+        "quoteSource": "مثل عربي"
+      },
+      "en": {
+        "name": "Academic Success",
+        "summary": "Organized study, review, reading and exam preparation without last-minute stress.",
+        "boardTitle": "My 2027 Study Year",
+        "subtitle": "Learning calmly, moving steadily",
+        "quote": "Whoever works hard finds, and whoever plants harvests.",
+        "quoteSource": "Arabic proverb"
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "رفع معدلي الدراسي",
+          "en": "Raise my grades"
+        },
+        "description": {
+          "ar": "مراجعة منتظمة بدل المذاكرة المتأخرة.",
+          "en": "Regular review instead of late cramming."
+        },
+        "targetMonth": 6,
+        "imageKey": "books",
+        "stages": [
+          {
+            "title": {
+              "ar": "بناء النظام",
+              "en": "Build the system"
+            },
+            "startMonth": 1,
+            "endMonth": 2,
+            "expectedOutcome": {
+              "ar": "جدول أسبوعي واقعي وملاحظات مرتبة لكل مادة.",
+              "en": "A realistic weekly timetable and tidy notes per subject."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إعداد جدول الدراسة",
+                  "en": "Set up a study timetable"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "ترتيب ملاحظات الأسبوع",
+                  "en": "Tidy the week's notes"
+                },
+                "durationMinutes": 40,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "المراجعة المستمرة",
+              "en": "Keep reviewing"
+            },
+            "startMonth": 3,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "لا مادة متراكمة قبل الامتحانات.",
+              "en": "No subject left behind before exams."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "جلسة مراجعة مركزة",
+                  "en": "Focused review session"
+                },
+                "durationMinutes": 45,
+                "frequency": "Weekly",
+                "timesPerPeriod": 4
+              },
+              {
+                "title": {
+                  "ar": "حل نموذج امتحان",
+                  "en": "Solve a past exam paper"
+                },
+                "durationMinutes": 90,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "إنجاز بحث متميز",
+          "en": "Complete a strong research paper"
+        },
+        "description": {
+          "ar": "بحث واحد أفخر به من الفكرة حتى التسليم.",
+          "en": "One paper I am proud of, from idea to submission."
+        },
+        "targetMonth": 10,
+        "imageKey": "notebook",
+        "stages": [
+          {
+            "title": {
+              "ar": "السؤال والمصادر",
+              "en": "Question and sources"
+            },
+            "startMonth": 3,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "سؤال بحث واضح و١٥ مصدرًا ملخصًا.",
+              "en": "A clear research question and 15 summarized sources."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "مناقشة الفكرة مع المشرف",
+                  "en": "Discuss the idea with my supervisor"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "تلخيص مصدر علمي",
+                  "en": "Summarize one academic source"
+                },
+                "durationMinutes": 40,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الكتابة والتسليم",
+              "en": "Write and submit"
+            },
+            "startMonth": 7,
+            "endMonth": 10,
+            "expectedOutcome": {
+              "ar": "نسخة نهائية مدققة ومسلّمة.",
+              "en": "A proofread final version, submitted."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "كتابة ٣٠٠ كلمة",
+                  "en": "Write 300 words"
+                },
+                "durationMinutes": 45,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              },
+              {
+                "title": {
+                  "ar": "تدقيق المراجع والاقتباسات",
+                  "en": "Check references and citations"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "إتقان اللغة الأكاديمية",
+          "en": "Strengthen my academic English"
+        },
+        "description": {
+          "ar": "قراءة وكتابة أكاديمية بثقة أكبر.",
+          "en": "Read and write academic texts with more confidence."
+        },
+        "targetMonth": 11,
+        "imageKey": "journal",
+        "stages": [
+          {
+            "title": {
+              "ar": "المفردات والقراءة",
+              "en": "Vocabulary and reading"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "قراءة مقال علمي كامل بفهم جيد.",
+              "en": "Read a full academic article with good understanding."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تعلّم ١٠ مصطلحات جديدة",
+                  "en": "Learn 10 new terms"
+                },
+                "durationMinutes": 20,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              },
+              {
+                "title": {
+                  "ar": "قراءة مقال أكاديمي",
+                  "en": "Read an academic article"
+                },
+                "durationMinutes": 40,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الكتابة والتحدث",
+              "en": "Writing and speaking"
+            },
+            "startMonth": 7,
+            "endMonth": 11,
+            "expectedOutcome": {
+              "ar": "اجتياز اختبار تجريبي بالدرجة المطلوبة.",
+              "en": "Reach my target score in a practice test."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "كتابة فقرة وتصحيحها",
+                  "en": "Write and correct a paragraph"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "اختبار تجريبي كامل",
+                  "en": "Full practice test"
+                },
+                "durationMinutes": 120,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "توازن بين الدراسة والحياة",
+          "en": "Balance study and life"
+        },
+        "description": {
+          "ar": "طاقة تكفي العام كله لا أسبوع الامتحانات فقط.",
+          "en": "Energy for the whole year, not only exam week."
+        },
+        "targetMonth": 12,
+        "imageKey": "garden",
+        "stages": [
+          {
+            "title": {
+              "ar": "حدود واضحة",
+              "en": "Clear limits"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "نوم منتظم ويوم راحة أسبوعي.",
+              "en": "Regular sleep and one weekly day off."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إغلاق الكتب قبل النوم بساعة",
+                  "en": "Close the books an hour before bed"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 5
+              },
+              {
+                "title": {
+                  "ar": "نشاط بعيد عن الدراسة",
+                  "en": "An activity unrelated to study"
+                },
+                "durationMinutes": 60,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "الاستمرار",
+              "en": "Keep it going"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "عادات راحة ثابتة حتى في أيام الضغط.",
+              "en": "Rest habits that survive busy weeks."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "لقاء مع الأصدقاء",
+                  "en": "Meet friends"
+                },
+                "durationMinutes": 90,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "مراجعة مستوى طاقتي",
+                  "en": "Check in on my energy"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

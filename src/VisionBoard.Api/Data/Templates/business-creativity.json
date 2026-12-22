@@ -1,0 +1,348 @@
+{
+  "key": "business-creativity",
+  "category": "career-finance",
+  "imageKey": "studio",
+  "sortOrder": 8,
+  "featured": false,
+  "content": {
+    "translations": {
+      "ar": {
+        "name": "الأعمال والإبداع",
+        "summary": "من الفكرة إلى الإطلاق، مع مساحة أسبوعية للإبداع.",
+        "boardTitle": "مشروعي في ٢٠٢٧",
+        "subtitle": "أحوّل الأفكار إلى أعمال",
+        "quote": "ابدأ بما لديك، وحسّنه وأنت تمضي."
+      },
+      "en": {
+        "name": "Business & Creativity",
+        "summary": "From idea to launch, with weekly room for creative work.",
+        "boardTitle": "My 2027 Venture",
+        "subtitle": "Turning ideas into work",
+        "quote": "Start with what you have, and improve it as you go."
+      }
+    },
+    "goals": [
+      {
+        "title": {
+          "ar": "إطلاق مشروعي",
+          "en": "Launch my business"
+        },
+        "description": {
+          "ar": "منتج أو خدمة بسيطة بين أيدي عملاء حقيقيين.",
+          "en": "A simple product or service in real customers' hands."
+        },
+        "targetMonth": 9,
+        "imageKey": "studio",
+        "stages": [
+          {
+            "title": {
+              "ar": "التحقق من الفكرة",
+              "en": "Validate"
+            },
+            "startMonth": 1,
+            "endMonth": 4,
+            "expectedOutcome": {
+              "ar": "مشكلة واضحة وعشر محادثات مع عملاء.",
+              "en": "A clear problem and ten customer conversations."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "مقابلة عميل محتمل",
+                  "en": "Interview a possible customer"
+                },
+                "durationMinutes": 30,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "كتابة نموذج العمل في صفحة",
+                  "en": "Write a one-page business model"
+                },
+                "durationMinutes": 90,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "البناء والإطلاق",
+              "en": "Build and launch"
+            },
+            "startMonth": 5,
+            "endMonth": 9,
+            "expectedOutcome": {
+              "ar": "نسخة أولى منشورة وأول عملية بيع.",
+              "en": "A first version live and a first sale."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "العمل على النسخة الأولى",
+                  "en": "Work on the first version"
+                },
+                "durationMinutes": 90,
+                "frequency": "Weekly",
+                "timesPerPeriod": 3
+              },
+              {
+                "title": {
+                  "ar": "إعلان الإطلاق",
+                  "en": "Announce the launch"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "هوية بصرية مميزة",
+          "en": "A distinctive brand"
+        },
+        "description": {
+          "ar": "اسم وألوان ورسالة يتذكرها الناس.",
+          "en": "A name, colors and message people remember."
+        },
+        "targetMonth": 5,
+        "imageKey": "desk",
+        "stages": [
+          {
+            "title": {
+              "ar": "الجوهر",
+              "en": "The essence"
+            },
+            "startMonth": 1,
+            "endMonth": 3,
+            "expectedOutcome": {
+              "ar": "رسالة واسم معتمدان.",
+              "en": "A final name and message."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "كتابة قصة المشروع",
+                  "en": "Write the project's story"
+                },
+                "durationMinutes": 60,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "جمع مراجع بصرية",
+                  "en": "Collect visual references"
+                },
+                "durationMinutes": 30,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التصميم",
+              "en": "Design"
+            },
+            "startMonth": 4,
+            "endMonth": 5,
+            "expectedOutcome": {
+              "ar": "شعار ودليل ألوان وقوالب جاهزة.",
+              "en": "A logo, color guide and ready-made layouts."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "تطوير الشعار",
+                  "en": "Develop the logo"
+                },
+                "durationMinutes": 90,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "أخذ رأي خمسة أشخاص",
+                  "en": "Ask five people for their opinion"
+                },
+                "durationMinutes": 40,
+                "frequency": "Once",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "ar": "إنتاج إبداعي منتظم",
+          "en": "Create regularly"
+        },
+        "description": {
+          "ar": "نشر ٢٤ عملًا خلال العام.",
+          "en": "Publish 24 pieces during the year."
+        },
+        "targetMonth": 12,
+        "imageKey": "journal",
+        "stages": [
+          {
+            "title": {
+              "ar": "الإيقاع",
+              "en": "Find the rhythm"
+            },
+            "startMonth": 1,
+            "endMonth": 6,
+            "expectedOutcome": {
+              "ar": "نشر ١٢ عملًا.",
+              "en": "12 pieces published."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "نشر عمل جديد",
+                  "en": "Publish a new piece"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2,
+                "amount": 1
+              },
+              {
+                "title": {
+                  "ar": "جلسة إبداع حرة",
+                  "en": "Free creative session"
+                },
+                "durationMinutes": 45,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              }
+            ],
+            "cumulativeTarget": 12
+          },
+          {
+            "title": {
+              "ar": "التطوير",
+              "en": "Refine"
+            },
+            "startMonth": 7,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "نشر ٢٤ عملًا وأسلوب أوضح.",
+              "en": "24 pieces published and a clearer style."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "نشر عمل جديد",
+                  "en": "Publish a new piece"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 2,
+                "amount": 1
+              },
+              {
+                "title": {
+                  "ar": "تعلّم تقنية جديدة",
+                  "en": "Learn a new technique"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ],
+            "cumulativeTarget": 24
+          }
+        ],
+        "numericTarget": 24,
+        "unit": {
+          "ar": "عمل",
+          "en": "pieces"
+        }
+      },
+      {
+        "title": {
+          "ar": "عملاء أوفياء",
+          "en": "Loyal customers"
+        },
+        "description": {
+          "ar": "عملاء يعودون ويوصون بي.",
+          "en": "Customers who return and recommend me."
+        },
+        "targetMonth": 12,
+        "imageKey": "planner",
+        "stages": [
+          {
+            "title": {
+              "ar": "الاستماع",
+              "en": "Listen"
+            },
+            "startMonth": 6,
+            "endMonth": 8,
+            "expectedOutcome": {
+              "ar": "فهم ما يعجبهم وما يزعجهم.",
+              "en": "Know what pleases and what bothers them."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "طلب رأي عميل",
+                  "en": "Ask a customer for feedback"
+                },
+                "durationMinutes": 15,
+                "frequency": "Weekly",
+                "timesPerPeriod": 1
+              },
+              {
+                "title": {
+                  "ar": "إصلاح ملاحظة متكررة",
+                  "en": "Fix one repeated complaint"
+                },
+                "durationMinutes": 60,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التعزيز",
+              "en": "Strengthen"
+            },
+            "startMonth": 9,
+            "endMonth": 12,
+            "expectedOutcome": {
+              "ar": "خمس توصيات مكتوبة.",
+              "en": "Five written recommendations."
+            },
+            "tasks": [
+              {
+                "title": {
+                  "ar": "إرسال رسالة شكر",
+                  "en": "Send a thank-you message"
+                },
+                "durationMinutes": 10,
+                "frequency": "Weekly",
+                "timesPerPeriod": 2
+              },
+              {
+                "title": {
+                  "ar": "تقديم عرض للعملاء السابقين",
+                  "en": "Make an offer to past customers"
+                },
+                "durationMinutes": 45,
+                "frequency": "Monthly",
+                "timesPerPeriod": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
